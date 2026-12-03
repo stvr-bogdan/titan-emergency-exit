@@ -6,7 +6,14 @@
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#0d0d0d" />
     <meta name="referrer" content="no-referrer" />
+    <!-- No plugins, no forms, no frames, no workers, no other base: the page needs none of them. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'"
+    />
     <title>Titan — emergency exit</title>
+    <!-- Without one, the browser asks the host for /favicon.ico. -->
+    <link rel="icon" href="data:," />
     <meta name="description" content="Take everything on your Titan smart accounts to your own address, without Titan's servers." />
     <script type="module">
 // \0rolldown/runtime.js
@@ -25277,8 +25284,8 @@ var _virtual_titan_exit_scope_default = {
 		}
 	],
 	"build": {
-		"version": "1.0.0",
-		"commit": "24f661041519"
+		"version": "1.0.1",
+		"commit": "404c0349b211"
 	}
 };
 // ../../packages/account-core/src/abis.ts
@@ -26322,8 +26329,8 @@ var WORDS = {
 		native: (amount, symbol) => `${amount} ${symbol} → to your address`,
 		notTitans: (address) => `a token Titan does not know; its address is ${address}`,
 		skipped: "Left out, because it does not go through right now (try again later):",
-		pending: (amount, vault) => `A withdrawal of ${amount} shares from ${vault} is waiting to be paid by the vault's service. This page cannot pay it out: only the vault's service can.`,
-		pendingCancel: "Ask it back. The shares come back once the vault's service carries the cancellation out; then come back here and take them.",
+		pending: (amount, vault) => `A withdrawal of ${amount} shares from ${vault} is waiting to be paid by the vault's service; only that service can pay it. Best leave it: once it is paid, open this page again and take everything — the payout comes to your address.`,
+		pendingCancel: "Ask it back instead: tick this only if you want the shares back rather than the payout. The vault's service carries the cancellation out too, not at once; then come back here and take the shares.",
 		cancelling: (vault) => `A withdrawal from ${vault} is being asked back. Once the vault's service returns the shares, come back here and take them.`,
 		gas: (cost, need, symbol, network, balance) => `Network fee: about ${cost} ${symbol}. Your address must hold at least ${need} ${symbol} on ${network}; what is not used comes back in the same transaction. You have ${balance} ${symbol}.`,
 		noEth: (network, symbol, address) => `Not enough ${symbol} on ${network}. Send a little ${symbol} on the ${network} network to your address ${address} (from an exchange or another wallet), then press “Refresh”.`,
@@ -26341,6 +26348,12 @@ var WORDS = {
 		rejected: "Declined in the wallet. Nothing was sent.",
 		sent: "Sent. Waiting for it to be included in a block…",
 		done: "Done: everything listed is on your address.",
+		doneCancel: "Done: the withdrawal is being asked back. Once the vault's service returns the shares, come back here and take them.",
+		doneHint: "Your wallet may not show all of it (Titan vault shares, tokens it does not know): add them in the wallet by their address, or look your address up in the explorer.",
+		askBack: (address) => `Ask the withdrawal back for ${address}`,
+		nothingAnywhere: "Nothing was found on any network. Check that you connected the address you used with Titan (“Use another address”). Shares of deposits made straight from your wallet are on your wallet's own address already: this page looks only at Titan accounts.",
+		noWalletFile: "No wallet found. Some wallet extensions do not connect to a page opened from a file: open https://stvr-bogdan.github.io/titan-emergency-exit/ instead, or serve this file on localhost (the README says how), or let the extension read files in its settings.",
+		repo: "Instructions and the published file:",
 		failedInside: "The transaction went through, but the operation inside it failed: nothing moved, only the network fee was paid. Press “Refresh” and try again.",
 		notConfirmed: "No answer yet whether it was included. Check the transaction in the explorer before trying again.",
 		wouldFail: "A run of the signed transaction shows the operation would not go through as the network stands now. Nothing was sent. Press “Refresh” and try again.",
@@ -26371,7 +26384,8 @@ var WORDS = {
 		saved: "Saved.",
 		notSaved: (fields) => `Not saved, because the value is not valid: ${fields}.`,
 		version: (version, commit) => `Version ${version}, built from ${commit}.`,
-		verify: "To check that this is the real page, compare the SHA-256 of this file with the one published at github.com/stvr-bogdan/titan-emergency-exit.",
+		verify: "The real page lives only at https://stvr-bogdan.github.io/titan-emergency-exit/. A downloaded copy is checked by comparing its SHA-256 with SHA256SUMS in the repository (the README says how).",
+		framed: "This page does not work inside another page. Open it by its own address: https://stvr-bogdan.github.io/titan-emergency-exit/",
 		talksTo: "This page sends nothing anywhere except requests to the blockchain nodes above and, when you press “Find all tokens”, to Blockscout."
 	},
 	ru: {
@@ -26380,7 +26394,7 @@ var WORDS = {
 		how: [
 			"Она читает блокчейн через общедоступные узлы (их можно сменить в разделе «Узлы и источники» внизу), сама собирает операцию, а подписываете и отправляете её вы своим кошельком.",
 			"Получатель — всегда подключённый адрес. Поля для другого адреса нет.",
-			"Плату сети вы платите в ETH со своего адреса, в той сети, из которой забираете."
+			"Плата сети берётся в ETH с вашего адреса, в той сети, из которой вы забираете."
 		],
 		noTitan: "Ничто здесь не обращается к Titan. Если страница просит у вас сид‑фразу или приватный ключ — это не наша страница: закройте её.",
 		language: "Language: English",
@@ -26413,8 +26427,8 @@ var WORDS = {
 		native: (amount, symbol) => `${amount} ${symbol} → на ваш адрес`,
 		notTitans: (address) => `токен, которого Titan не знает; его адрес ${address}`,
 		skipped: "Не войдёт, потому что сейчас не проходит (попробуйте позже):",
-		pending: (amount, vault) => `Вывод ${amount} долей из ${vault} ждёт, пока его исполнит сервис vault'а. Эта страница исполнить его не может: это делает только сервис vault'а.`,
-		pendingCancel: "Отменить вывод. Доли вернутся, когда сервис vault'а исполнит отмену; после этого зайдите сюда снова и заберите их.",
+		pending: (amount, vault) => `Вывод ${amount} долей из ${vault} ждёт, пока его исполнит сервис vault'а; исполнить его может только этот сервис. Лучше оставьте как есть: когда вывод исполнят, откройте страницу снова и заберите всё — выплата придёт на ваш адрес.`,
+		pendingCancel: "Или отменить вывод: ставьте галочку, только если хотите вместо выплаты получить доли обратно. Отмену тоже исполняет сервис vault'а, и не сразу; после этого зайдите сюда снова и заберите доли.",
 		cancelling: (vault) => `Вывод из ${vault} отменяется. Когда сервис vault'а вернёт доли, зайдите сюда снова и заберите их.`,
 		gas: (cost, need, symbol, network, balance) => `Плата сети: около ${cost} ${symbol}. На вашем адресе в сети ${network} должно быть не меньше ${need} ${symbol}; неизрасходованное вернётся в той же транзакции. Сейчас у вас ${balance} ${symbol}.`,
 		noEth: (network, symbol, address) => `Не хватает ${symbol} в сети ${network}. Пришлите немного ${symbol} в сети ${network} на свой адрес ${address} (с биржи или из другого кошелька) и нажмите «Обновить».`,
@@ -26432,6 +26446,12 @@ var WORDS = {
 		rejected: "Отклонено в кошельке. Ничего не отправлено.",
 		sent: "Отправлено. Ждём включения в блок…",
 		done: "Готово: всё перечисленное на вашем адресе.",
+		doneCancel: "Готово: вывод отменяется. Когда сервис vault'а вернёт доли, зайдите сюда снова и заберите их.",
+		doneHint: "Кошелёк может показать не всё пришедшее (доли vault'ов Titan, незнакомые ему токены): добавьте их в кошельке по адресу или найдите свой адрес в обозревателе.",
+		askBack: (address) => `Отменить вывод для ${address}`,
+		nothingAnywhere: "Ни в одной сети ничего не найдено. Проверьте, что подключён адрес, с которым вы пользовались Titan («Другой адрес»). Доли от депозитов прямо с кошелька уже лежат на адресе самого кошелька: эта страница смотрит только аккаунты Titan.",
+		noWalletFile: "Кошелёк не найден. Некоторые расширения‑кошельки не подключаются к странице, открытой из файла: откройте https://stvr-bogdan.github.io/titan-emergency-exit/, или раздайте файл через localhost (как — в README), или разрешите расширению доступ к файлам в его настройках.",
+		repo: "Инструкция и опубликованный файл:",
 		failedInside: "Транзакция прошла, но операция внутри не исполнилась: ничего не сдвинулось, оплачена только плата сети. Нажмите «Обновить» и попробуйте снова.",
 		notConfirmed: "Пока нет ответа, включена ли транзакция. Проверьте её в обозревателе, прежде чем пробовать снова.",
 		wouldFail: "Пробный прогон подписанной транзакции показал, что операция сейчас не пройдёт. Ничего не отправлено. Нажмите «Обновить» и попробуйте снова.",
@@ -26462,7 +26482,8 @@ var WORDS = {
 		saved: "Сохранено.",
 		notSaved: (fields) => `Не сохранено, потому что значение неверное: ${fields}.`,
 		version: (version, commit) => `Версия ${version}, сборка ${commit}.`,
-		verify: "Чтобы проверить, что это настоящая страница, сравните SHA-256 этого файла с опубликованным на github.com/stvr-bogdan/titan-emergency-exit.",
+		verify: "Настоящая страница живёт только по адресу https://stvr-bogdan.github.io/titan-emergency-exit/. Скачанную копию проверяют, сравнив её SHA-256 с файлом SHA256SUMS в репозитории (как — в README).",
+		framed: "Эта страница не работает внутри другой страницы. Откройте её по её собственному адресу: https://stvr-bogdan.github.io/titan-emergency-exit/",
 		talksTo: "Эта страница ничего никуда не отправляет, кроме запросов к узлам блокчейна выше и, когда вы нажимаете «Найти все токены», к Blockscout."
 	}
 };
@@ -29216,7 +29237,8 @@ async function findTokens(client, accounts, sources, onStage) {
 				const response = await fetch(`${sources.blockscout.replace(/\/+$/, "")}/api/v2/addresses/${account}/token-balances`, {
 					headers: { accept: "application/json" },
 					credentials: "omit",
-					referrerPolicy: "no-referrer"
+					referrerPolicy: "no-referrer",
+					signal: AbortSignal.timeout(2e4)
 				});
 				if (response.status === 404) continue;
 				if (!response.ok) throw new Error(`Blockscout answered ${response.status}`);
@@ -29589,6 +29611,11 @@ function draftOf(settings) {
 	return draft;
 }
 var words = () => WORDS[state.lang];
+/** An amount as the visitor's language writes it: a decimal comma in Russian. */
+var fmt = (value, decimals) => {
+	const text = amount(value, decimals);
+	return state.lang === "ru" ? text.replace(".", ",") : text;
+};
 var viewOf = (chain) => state.chains.get(chain.id);
 var rpcOf = (chain) => state.settings.rpc[chain.id] || chain.rpcs[0];
 /** An error's first line, without the full stop the sentence around it brings. */
@@ -29663,7 +29690,7 @@ function connectStep() {
 		onclick: () => connectWith(state.provider, true)
 	}, w.reconnect));
 	else if (state.wallets === void 0 || state.connecting) body.push(h("p", { class: "muted" }, w.connecting));
-	else if (state.wallets.length === 0) body.push(h("p", { class: "warn" }, w.noWallet));
+	else if (state.wallets.length === 0) body.push(h("p", { class: "warn" }, location.protocol === "file:" ? w.noWalletFile : w.noWallet));
 	else body.push(h("div", { class: "wallets" }, state.wallets.map((offer) => h("button", {
 		class: "wallet",
 		"data-testid": `wallet-${offer.id}`,
@@ -29680,7 +29707,17 @@ function connectStep() {
 function chainsStep() {
 	const w = words();
 	if (!state.owner) return h("section", { class: "band muted-band" }, h("h2", null, w.step2));
-	return h("section", { class: "band" }, h("h2", null, w.step2), h("p", { class: "muted" }, w.step2Hint), EXIT_CHAINS.map((chain) => chainBlock(chain)));
+	return h("section", { class: "band" }, h("h2", null, w.step2), h("p", { class: "muted" }, w.step2Hint), EXIT_CHAINS.map((chain) => chainBlock(chain)), nothingAnywhere() ? h("p", {
+		class: "warn",
+		"data-testid": "nothing-anywhere"
+	}, w.nothingAnywhere) : null);
+}
+/** Every network read, and nothing on any of them. */
+function nothingAnywhere() {
+	return EXIT_CHAINS.every((chain) => {
+		const view = viewOf(chain);
+		return view.status === "ready" && view.scan?.plans.every(({ plan }) => !hasAnything(plan)) === true;
+	});
 }
 function chainBlock(chain) {
 	const w = words();
@@ -29715,7 +29752,10 @@ function chainBlock(chain) {
 		class: "quiet-button",
 		"data-testid": `rescan-${chain.id}`,
 		disabled: view.status === "scanning",
-		onclick: () => scan(chain)
+		onclick: () => {
+			if (view.sending?.result) view.sending = void 0;
+			scan(chain);
+		}
 	}, w.rescan)), ...content);
 }
 var hasAnything = (plan) => plan.steps.length > 0 || plan.skipped.length > 0 || plan.holdings.vaults.some((vault) => vault.pendingShares > 0n);
@@ -29744,17 +29784,17 @@ function describe(chain, view, step) {
 	switch (action.kind) {
 		case "payout": {
 			const asset = tokenOf(view, action.asset);
-			return w.payout(amount(action.amount, asset.decimals), asset.symbol, vaultName(chain, action.vault));
+			return w.payout(fmt(action.amount, asset.decimals), asset.symbol, vaultName(chain, action.vault));
 		}
-		case "cancelledShares": return w.cancelledShares(amount(action.shares, tokenOf(view, action.vault).decimals), vaultName(chain, action.vault));
-		case "cancel": return w.cancel(amount(action.shares, tokenOf(view, action.vault).decimals), vaultName(chain, action.vault));
-		case "redeem": return w.redeem(amount(action.shares, tokenOf(view, action.vault).decimals), vaultName(chain, action.vault), tokenOf(view, action.asset).symbol);
+		case "cancelledShares": return w.cancelledShares(fmt(action.shares, tokenOf(view, action.vault).decimals), vaultName(chain, action.vault));
+		case "cancel": return w.cancel(fmt(action.shares, tokenOf(view, action.vault).decimals), vaultName(chain, action.vault));
+		case "redeem": return w.redeem(fmt(action.shares, tokenOf(view, action.vault).decimals), vaultName(chain, action.vault), tokenOf(view, action.asset).symbol);
 		case "transfer": {
 			const token = tokenOf(view, action.token);
-			const line = w.transfer(amount(action.amount, token.decimals), token.symbol);
+			const line = w.transfer(fmt(action.amount, token.decimals), token.symbol);
 			return knownToken(chain, action.token) ? line : `${line} — ${w.notTitans(action.token)}`;
 		}
-		case "native": return w.native(amount(action.amount, 18), chain.chain.nativeCurrency.symbol);
+		case "native": return w.native(fmt(action.amount, 18), chain.chain.nativeCurrency.symbol);
 	}
 }
 function accountBlock(chain, view, kind, plan) {
@@ -29771,7 +29811,7 @@ function accountBlock(chain, view, kind, plan) {
 			continue;
 		}
 		const key = vault.vault.toLowerCase();
-		parts.push(h("div", { class: "note" }, h("p", null, w.pending(amount(vault.pendingShares, tokenOf(view, vault.vault).decimals), name)), h("label", { class: "check" }, h("input", {
+		parts.push(h("div", { class: "note" }, h("p", null, w.pending(fmt(vault.pendingShares, tokenOf(view, vault.vault).decimals), name)), h("label", { class: "check" }, h("input", {
 			type: "checkbox",
 			"data-testid": `cancel-${chain.id}-${kind}`,
 			checked: view.cancel.has(key),
@@ -29793,14 +29833,14 @@ function accountBlock(chain, view, kind, plan) {
 	if (skipped.length > 0) parts.push(h("p", { class: "muted" }, w.skipped), h("ul", { class: "steps skipped" }, skipped.map((choice) => h("li", null, choice[0] ? describe(chain, view, choice[0]) : ""))));
 	if (steps.length > 0) {
 		const shortOfEth = scanned.ownerBalance < plan.ethNeeded;
-		parts.push(h("p", { class: "muted" }, w.gas(amount(plan.costEstimate, 18), amount(plan.ethNeeded, 18), native, chain.name, amount(scanned.ownerBalance, 18))));
+		parts.push(h("p", { class: "muted" }, w.gas(fmt(plan.costEstimate, 18).replace(/^≈/, ""), fmt(plan.ethNeeded, 18), native, chain.name, fmt(scanned.ownerBalance, 18))));
 		if (shortOfEth) parts.push(h("p", { class: "bad" }, w.noEth(chain.name, native, owner)));
 		parts.push(h("button", {
 			class: "primary",
 			"data-testid": `take-${chain.id}-${kind}`,
 			disabled: shortOfEth || state.sendingNow || view.status !== "ready" || scanned.ownerKind === "contract",
-			onclick: () => takeOut(chain, kind, plan)
-		}, w.takeAll(short(owner))));
+			onclick: () => takeOut(chain, kind, plan, steps.every((step) => step.action.kind === "cancel"))
+		}, steps.every((step) => step.action.kind === "cancel") ? w.askBack(short(owner)) : w.takeAll(short(owner))));
 	}
 	if (view.sending && view.sending.kind === kind) parts.push(statusLine(chain, view));
 	return h("div", {
@@ -29819,11 +29859,11 @@ function stageText(stage, chain) {
 		case "sent": return w.sent;
 	}
 }
-function resultText(result, chain, owner) {
+function resultText(result, chain, owner, onlyCancel) {
 	const w = words();
 	switch (result.outcome) {
 		case "done": return {
-			text: w.done,
+			text: onlyCancel ? w.doneCancel : `${w.done} ${w.doneHint}`,
 			tone: "good"
 		};
 		case "failedInside": return {
@@ -29872,7 +29912,7 @@ function statusLine(chain, view) {
 	const w = words();
 	const sending = view.sending;
 	if (!sending) return null;
-	const { text, tone } = sending.result ? resultText(sending.result, chain, sending.owner) : {
+	const { text, tone } = sending.result ? resultText(sending.result, chain, sending.owner, sending.onlyCancel) : {
 		text: sending.stage ? stageText(sending.stage, chain) : w.replanning,
 		tone: "busy"
 	};
@@ -29949,7 +29989,7 @@ function moreTokens(chain, view) {
 				else view.take.delete(key);
 				scan(chain);
 			}
-		}), ` ${amount(held, info.decimals)} ${info.symbol} `, link(explorerAddress(chain.explorer, info.address), short(info.address))), h("span", { class: "muted" }, ` — ${w.unknownToken}`));
+		}), ` ${fmt(held, info.decimals)} ${info.symbol} `, link(explorerAddress(chain.explorer, info.address), short(info.address))), h("span", { class: "muted" }, ` — ${w.unknownToken}`));
 	})) : null);
 }
 function settingsBlock() {
@@ -29997,7 +30037,7 @@ function settingsBlock() {
 }
 function footer() {
 	const w = words();
-	return h("footer", { class: "band foot" }, h("p", null, w.version(BUILD.version, BUILD.commit)), h("p", null, w.verify), h("p", null, w.talksTo));
+	return h("footer", { class: "band foot" }, h("p", null, w.version(BUILD.version, BUILD.commit)), h("p", null, w.verify), h("p", null, `${w.repo} `, link("https://github.com/stvr-bogdan/titan-emergency-exit", "github.com/stvr-bogdan/titan-emergency-exit")), h("p", null, w.talksTo));
 }
 function saveDraft() {
 	const w = words();
@@ -30242,7 +30282,7 @@ async function find(chain) {
 	}
 	render();
 }
-async function takeOut(chain, kind, plan) {
+async function takeOut(chain, kind, plan, onlyCancel = false) {
 	const owner = state.owner;
 	const provider = state.provider;
 	if (!owner || !provider || state.sendingNow) return;
@@ -30251,6 +30291,7 @@ async function takeOut(chain, kind, plan) {
 	const sending = {
 		kind,
 		owner,
+		onlyCancel,
 		stage: { stage: "replanning" }
 	};
 	view.sending = sending;
@@ -30277,6 +30318,11 @@ async function takeOut(chain, kind, plan) {
 	view.sending = sending;
 	if (result.outcome === "done" || result.outcome === "failedInside" || result.outcome === "changed" || result.outcome === "wouldFail") await scan(chain);
 	render();
+}
+if (window.top !== window.self) {
+	const app = document.getElementById("app");
+	if (app) app.replaceChildren(h("p", { class: "bad" }, words().framed));
+	throw new Error("the exit page does not run inside a frame");
 }
 render();
 discoverWallets((offers) => {
