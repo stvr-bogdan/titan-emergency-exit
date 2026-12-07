@@ -25020,12 +25020,6 @@ var _virtual_titan_exit_scope_default = {
 		},
 		{
 			"chainId": 8453,
-			"address": "0xb20000000000000000000078ee7ce2fE4908108C",
-			"symbol": "NVDAc",
-			"decimals": 8
-		},
-		{
-			"chainId": 8453,
 			"address": "0xb2000000000000000000002D0BA3164cc74f58B7",
 			"symbol": "GOOGLc",
 			"decimals": 8
@@ -25038,14 +25032,32 @@ var _virtual_titan_exit_scope_default = {
 		},
 		{
 			"chainId": 8453,
+			"address": "0xb20000000000000000000078ee7ce2fE4908108C",
+			"symbol": "NVDAc",
+			"decimals": 8
+		},
+		{
+			"chainId": 8453,
+			"address": "0xb200000000000000000000397293Cb8cda9a10c5",
+			"symbol": "SNDKc",
+			"decimals": 8
+		},
+		{
+			"chainId": 8453,
+			"address": "0xb20000000000000000000016e38FD364d271Ba28",
+			"symbol": "ANTc",
+			"decimals": 8
+		},
+		{
+			"chainId": 8453,
 			"address": "0xb2000000000000000000007b9fcbd005511aCBd5",
 			"symbol": "SPCXc",
 			"decimals": 8
 		},
 		{
 			"chainId": 8453,
-			"address": "0xb2000000000000000000008bC8786B856E61707C",
-			"symbol": "METAc",
+			"address": "0xb2000000000000000000004884b426556b92883d",
+			"symbol": "MSTRc",
 			"decimals": 8
 		},
 		{
@@ -25062,8 +25074,8 @@ var _virtual_titan_exit_scope_default = {
 		},
 		{
 			"chainId": 8453,
-			"address": "0xb20000000000000000000058B8c947e44011dFE6",
-			"symbol": "NFLXc",
+			"address": "0xB200000000000000000000Ab99cFa739E253872B",
+			"symbol": "MSFTc",
 			"decimals": 8
 		},
 		{
@@ -25074,20 +25086,8 @@ var _virtual_titan_exit_scope_default = {
 		},
 		{
 			"chainId": 8453,
-			"address": "0xB200000000000000000000Ab99cFa739E253872B",
-			"symbol": "MSFTc",
-			"decimals": 8
-		},
-		{
-			"chainId": 8453,
-			"address": "0xb2000000000000000000007d16372840dF4dAbbe",
-			"symbol": "PLTRc",
-			"decimals": 8
-		},
-		{
-			"chainId": 8453,
-			"address": "0xB2000000000000000000004AFF16039bA04bdFBc",
-			"symbol": "INTCc",
+			"address": "0xb20000000000000000000058B8c947e44011dFE6",
+			"symbol": "NFLXc",
 			"decimals": 8
 		},
 		{
@@ -25098,8 +25098,20 @@ var _virtual_titan_exit_scope_default = {
 		},
 		{
 			"chainId": 8453,
+			"address": "0xb2000000000000000000007d16372840dF4dAbbe",
+			"symbol": "PLTRc",
+			"decimals": 8
+		},
+		{
+			"chainId": 8453,
 			"address": "0xb200000000000000000000347AFbA223D7B6b63C",
 			"symbol": "ORCLc",
+			"decimals": 8
+		},
+		{
+			"chainId": 8453,
+			"address": "0xB2000000000000000000004AFF16039bA04bdFBc",
+			"symbol": "INTCc",
 			"decimals": 8
 		},
 		{
@@ -25476,8 +25488,8 @@ var _virtual_titan_exit_scope_default = {
 		}
 	],
 	"build": {
-		"version": "1.0.3",
-		"commit": "45658aca8e83"
+		"version": "1.0.4",
+		"commit": "588f1b1fd90e"
 	}
 };
 // ../../packages/account-core/src/abis.ts
@@ -25841,14 +25853,7 @@ var everywhere = {
 	destinationValidator: baseCore.destinationValidator,
 	destinationExecutor: baseCore.destinationExecutor,
 	senderCreator: "0xBC6FB94D2f10A3B4349F592FFA80C4B7C97C1799",
-	hooks: {
-		approveErc20: baseCore.hooks.approveErc20,
-		permit2Pull: baseCore.hooks.permit2Pull,
-		feeSplitting: baseCore.hooks.feeSplitting,
-		offramp: baseCore.hooks.offramp,
-		batchTransfer: baseCore.hooks.batchTransfer,
-		deposit4626: baseCore.hooks.deposit4626
-	}
+	hooks: baseCore.hooks
 };
 var acrossByChain = {
 	1: {
