@@ -10,20 +10,20 @@
 
 This page takes everything on your Titan smart accounts to your own wallet address. It does not use Titan's servers at all: if Titan's app, API or company are gone, the page still works, because all it needs is the blockchain and your wallet.
 
-**Your accounts.** Titan keeps your funds on a _smart account_: a wallet that is a contract, controlled only by your wallet's key. It is the address the Titan app shows under Receive. You also have a second one, the _transit account_, which deposits from your own wallet pass through. The page looks at both, on Base, Ethereum, Optimism and Arbitrum: the addresses are the same on all four.
+**Your accounts.** Titan keeps your funds on a _smart account_: a wallet that is a contract, controlled only by your wallet's key. It is the address the Titan app shows under Receive. You also have a second one, the _transit account_, which deposits from your own wallet pass through. The page looks at both, on Base, Ethereum, Optimism, Arbitrum and Robinhood Chain: the addresses are the same on all five.
 
 The whole page is the one file `index.html` in this repository. It is not minified: you can read what it does.
 
 ### What you need
 
 - **The wallet you use with Titan** (MetaMask, Rabby, Coinbase Wallet or another): a browser extension on a computer, or a mobile wallet app with its own built-in browser. Only its key can sign for your accounts — if you no longer have that wallet, nobody, Titan included, can take the funds out.
-- **A little ETH on your wallet's own address**, on the network you take funds out on. ETH on the Titan account itself does not count. On Base, Optimism and Arbitrum the fee is a cent or less; your address must hold a little more for a moment (what is not used comes back in the same transaction). On Ethereum both depend on how busy the network is, from cents to tens of dollars. The page shows the exact amounts before you press anything.
+- **A little ETH on your wallet's own address**, on the network you take funds out on. ETH on the Titan account itself does not count. On Base, Optimism and Arbitrum the fee is a cent or less, on Robinhood Chain a few cents; your address must hold a little more for a moment (what is not used comes back in the same transaction). On Ethereum both depend on how busy the network is, from cents to tens of dollars. The page shows the exact amounts before you press anything.
 
 ### How to use it
 
 1. Open https://stvr-bogdan.github.io/titan-emergency-exit/ (on a phone: inside your wallet app's browser). The language button is at the top right.
 2. Press your wallet's button and connect the address you use with Titan.
-3. The page reads the four networks and shows, for each, what your main account and your transit account hold, and what the operation will do.
+3. The page reads the five networks and shows, for each, what your main account and your transit account hold, and what the operation will do.
 4. Press **Take everything to 0x…** for an account. Your wallet then asks:
    - if it is on another network, to **switch** to the right one (or to add it): agree;
    - for a **signature**. The wallet shows a string of characters, not words: it is the fingerprint of the operation listed on the page. Only your key can make it, and the operation can only send to your address;
@@ -66,20 +66,20 @@ You can open a downloaded `index.html` straight from your disk, but some wallet 
 
 Эта страница забирает всё с ваших смарт‑аккаунтов Titan на адрес вашего кошелька. Серверы Titan она не использует вовсе: если приложение, API или сама компания Titan пропадут, страница продолжит работать — ей нужны только блокчейн и ваш кошелёк.
 
-**Ваши аккаунты.** Titan держит ваши деньги на _смарт‑аккаунте_ — кошельке‑контракте, которым распоряжается только ключ вашего кошелька. Это адрес, который приложение Titan показывает в разделе Receive. Есть и второй, _транзитный_ аккаунт: через него проходят депозиты с вашего кошелька. Страница смотрит оба, в сетях Base, Ethereum, Optimism и Arbitrum: адреса во всех четырёх одни и те же.
+**Ваши аккаунты.** Titan держит ваши деньги на _смарт‑аккаунте_ — кошельке‑контракте, которым распоряжается только ключ вашего кошелька. Это адрес, который приложение Titan показывает в разделе Receive. Есть и второй, _транзитный_ аккаунт: через него проходят депозиты с вашего кошелька. Страница смотрит оба, в сетях Base, Ethereum, Optimism, Arbitrum и Robinhood Chain: адреса во всех пяти одни и те же.
 
 Вся страница — это один файл `index.html` в этом репозитории. Он не сжат: можно прочитать, что он делает.
 
 ### Что нужно
 
 - **Кошелёк, с которым вы пользуетесь Titan** (MetaMask, Rabby, Coinbase Wallet или другой): расширение в браузере на компьютере или мобильный кошелёк со встроенным браузером. Подписать за ваши аккаунты может только его ключ — если этого кошелька у вас больше нет, забрать деньги не сможет никто, включая Titan.
-- **Немного ETH на адресе самого кошелька** в той сети, из которой забираете. ETH на аккаунте Titan не в счёт. В Base, Optimism и Arbitrum плата — цент или меньше; на адресе на мгновение должно лежать чуть больше (неизрасходованное возвращается в той же транзакции). В Ethereum обе суммы зависят от загрузки сети — от центов до десятков долларов. Точные суммы страница покажет до того, как вы что‑то нажмёте.
+- **Немного ETH на адресе самого кошелька** в той сети, из которой забираете. ETH на аккаунте Titan не в счёт. В Base, Optimism и Arbitrum плата — цент или меньше, в Robinhood Chain — несколько центов; на адресе на мгновение должно лежать чуть больше (неизрасходованное возвращается в той же транзакции). В Ethereum обе суммы зависят от загрузки сети — от центов до десятков долларов. Точные суммы страница покажет до того, как вы что‑то нажмёте.
 
 ### Как пользоваться
 
 1. Откройте https://stvr-bogdan.github.io/titan-emergency-exit/ (на телефоне — во встроенном браузере приложения‑кошелька). Кнопка языка — вверху справа.
 2. Нажмите кнопку своего кошелька и подключите адрес, с которым пользуетесь Titan.
-3. Страница прочитает четыре сети и покажет для каждой, что лежит на основном и на транзитном аккаунтах и что сделает операция.
+3. Страница прочитает пять сетей и покажет для каждой, что лежит на основном и на транзитном аккаунтах и что сделает операция.
 4. Нажмите **«Забрать всё на 0x…»** у аккаунта. Кошелёк попросит:
    - если он в другой сети — **переключиться** на нужную (или добавить её): согласитесь;
    - **подпись**. Кошелёк покажет набор символов, а не слова: это отпечаток операции, перечисленной на странице. Сделать её может только ваш ключ, и отправить операция может только на ваш адрес;
