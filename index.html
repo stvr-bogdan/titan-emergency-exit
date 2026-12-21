@@ -3,18 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#0d0d0d" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#181b1f" />
     <meta name="referrer" content="no-referrer" />
     <!-- No plugins, no forms, no frames, no workers, no other base: the page needs none of them. -->
     <meta
       http-equiv="Content-Security-Policy"
       content="object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'"
     />
-    <title>Titan — emergency exit</title>
-    <!-- Without one, the browser asks the host for /favicon.ico. -->
-    <link rel="icon" href="data:," />
+    <title>Safe by Titan — emergency exit</title>
+    <!-- The app's own icon (apps/web/public/icon.svg), written into the page: without one, the browser asks the host for /favicon.ico. -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-28 -28 56 56' role='img' aria-label='Safe by Titan'%3E%3Cstyle%3E.s{fill:none;stroke:%231c1f24}.f{fill:%231c1f24}@media (prefers-color-scheme:dark){.s{stroke:%23e2e4e8}.f{fill:%23e2e4e8}}%3C/style%3E%3Cmask id='cut' maskUnits='userSpaceOnUse' x='-20' y='-20' width='40' height='40'%3E%3Crect x='-20' y='-20' width='40' height='40' fill='%23fff'/%3E%3Cpath d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02Z' stroke='%23000' stroke-width='1.2' transform='rotate(45)'/%3E%3Cpath d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02Z' stroke='%23000' stroke-width='1.2' transform='rotate(135)'/%3E%3Cpath d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02Z' stroke='%23000' stroke-width='1.2' transform='rotate(225)'/%3E%3Cpath d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02Z' stroke='%23000' stroke-width='1.2' transform='rotate(315)'/%3E%3C/mask%3E%3Ccircle class='s' r='16.15' stroke-width='2.5' mask='url(%23cut)'/%3E%3Cpath class='f' d='M-1.52 -5.96L-1.52 -13.6Q-1.52 -14.5 -2.7 -15L2.7 -15Q1.52 -14.5 1.52 -13.6L1.52 -5.96A6.15 6.15 0 0 0 -1.52 -5.96Z' transform='rotate(0)'/%3E%3Cpath class='f' d='M-1.52 -5.96L-1.52 -13.6Q-1.52 -14.5 -2.7 -15L2.7 -15Q1.52 -14.5 1.52 -13.6L1.52 -5.96A6.15 6.15 0 0 0 -1.52 -5.96Z' transform='rotate(90)'/%3E%3Cpath class='f' d='M-1.52 -5.96L-1.52 -13.6Q-1.52 -14.5 -2.7 -15L2.7 -15Q1.52 -14.5 1.52 -13.6L1.52 -5.96A6.15 6.15 0 0 0 -1.52 -5.96Z' transform='rotate(180)'/%3E%3Cpath class='f' d='M-1.52 -5.96L-1.52 -13.6Q-1.52 -14.5 -2.7 -15L2.7 -15Q1.52 -14.5 1.52 -13.6L1.52 -5.96A6.15 6.15 0 0 0 -1.52 -5.96Z' transform='rotate(270)'/%3E%3Cpath class='f' d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02ZM-2.93 -30.6H2.93V-31.45H-2.93ZM-3 -31.85H3V-33.3L1.6 -34.7H-1.6L-3 -33.3Z' transform='rotate(45)'/%3E%3Cpath class='f' d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02ZM-2.93 -30.6H2.93V-31.45H-2.93ZM-3 -31.85H3V-33.3L1.6 -34.7H-1.6L-3 -33.3Z' transform='rotate(135)'/%3E%3Cpath class='f' d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02ZM-2.93 -30.6H2.93V-31.45H-2.93ZM-3 -31.85H3V-33.3L1.6 -34.7H-1.6L-3 -33.3Z' transform='rotate(225)'/%3E%3Cpath class='f' d='M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02ZM-2.93 -30.6H2.93V-31.45H-2.93ZM-3 -31.85H3V-33.3L1.6 -34.7H-1.6L-3 -33.3Z' transform='rotate(315)'/%3E%3Ccircle class='f' r='5.18'/%3E%3C/svg%3E" />
     <meta name="description" content="Take everything on your Titan smart accounts to your own address, without Titan's servers." />
+    <!-- The theme chosen on an earlier visit, set before anything is painted: a light page never opens dark. -->
+    <script>
+      try {
+        if (localStorage.getItem("titan-exit:theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').setAttribute("content", "#f1f2f4");
+        }
+      } catch (_) {}
+    </script>
     <script type="module">
 // \0rolldown/runtime.js
 var __defProp = Object.defineProperty;
@@ -26702,12 +26711,18 @@ var entryPointAbi = parseAbi([
 	"event AccountDeployed(bytes32 indexed userOpHash, address indexed sender, address factory, address paymaster)"
 ]);
 parseAbi(["function allowance(address user, address token, address spender) view returns (uint160 amount, uint48 expiration, uint48 nonce)"]);
-parseAbi([
+/**
+* Across's pool: the deposit as the source chain records it, and the fill a relayer makes on the
+* destination chain. Addresses are 32-byte words here, the address in the low 20 bytes.
+*/
+var acrossSpokePoolAbi = parseAbi([
 	"struct RelayData { bytes32 depositor; bytes32 recipient; bytes32 exclusiveRelayer; bytes32 inputToken; bytes32 outputToken; uint256 inputAmount; uint256 outputAmount; uint256 originChainId; uint256 depositId; uint32 fillDeadline; uint32 exclusivityDeadline; bytes message; }",
 	"function fillRelay(RelayData relayData, uint256 repaymentChainId, bytes32 repaymentAddress)",
 	"function fillStatuses(bytes32 relayHash) view returns (uint256)",
 	"event FundsDeposited(bytes32 inputToken, bytes32 outputToken, uint256 inputAmount, uint256 outputAmount, uint256 indexed destinationChainId, uint256 indexed depositId, uint32 quoteTimestamp, uint32 fillDeadline, uint32 exclusivityDeadline, bytes32 indexed depositor, bytes32 recipient, bytes32 exclusiveRelayer, bytes message)"
 ]);
+parseAbi(["struct RelayExecutionEventInfo { bytes32 updatedRecipient; bytes32 updatedMessageHash; uint256 updatedOutputAmount; uint8 fillType; }", "event FilledRelay(bytes32 inputToken, bytes32 outputToken, uint256 inputAmount, uint256 outputAmount, uint256 repaymentChainId, uint256 indexed originChainId, uint256 indexed depositId, uint32 fillDeadline, uint32 exclusivityDeadline, bytes32 exclusiveRelayer, bytes32 indexed relayer, bytes32 depositor, bytes32 recipient, bytes32 messageHash, RelayExecutionEventInfo relayExecutionInfo)"]);
+parseAbi(["event ExecutedRelayerRefundRoot(uint256 amountToReturn, uint256 indexed chainId, uint256[] refundAmounts, uint32 indexed rootBundleId, uint32 indexed leafId, address l2TokenAddress, address[] refundAddresses, bool deferredRefunds, address caller)"]);
 parseAbi([
 	"function isMerkleRootUsed(address user, bytes32 merkleRoot) view returns (bool)",
 	"function processBridgedExecution(address tokenSent, address account, address[] dstTokens, uint256[] intentAmounts, bytes initData, bytes executorCalldata, bytes userSignatureData)",
@@ -26899,6 +26914,88 @@ var baseCore = {
 		kyberRouter: "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
 	}
 };
+// ../../packages/account-core/src/chains.ts
+var everywhere = {
+	entryPoint: baseCore.entryPoint,
+	validator: baseCore.validator,
+	executor: baseCore.executor,
+	paymaster: baseCore.paymaster,
+	accountFactory: baseCore.accountFactory,
+	bootstrap: baseCore.bootstrap,
+	destinationValidator: baseCore.destinationValidator,
+	destinationExecutor: baseCore.destinationExecutor,
+	senderCreator: "0xBC6FB94D2f10A3B4349F592FFA80C4B7C97C1799",
+	hooks: baseCore.hooks
+};
+var acrossByChain = {
+	1: {
+		spokePool: "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+		sendHook: "0x3FD1C727867f1733759D77B9Fb3395A8beA067ca",
+		adapter: "0xaa90922Bf3cBD191e48385e6F8b8Cd80A2C1f1D9"
+	},
+	10: {
+		spokePool: "0x6f26Bf09B1C792e3228e5467807a900A503c0281",
+		sendHook: "0x468e3c9bC33bC8705a8173523325CF55607fCf99",
+		adapter: "0x216e9f23619Ce120a9301347598a3bCE1Fd12A59"
+	},
+	4663: {
+		spokePool: "0xD29C85F15DF544bA632C9E25829fd29d767d7978",
+		sendHook: "0xB3d909e1837056dF6cadb7529c74E7400B87006C",
+		adapter: "0x8f0ebcBF5675b558f18FdADDF12CA158f48aB330"
+	},
+	8453: {
+		spokePool: "0x09aea4b2242abC8bb4BB78D537A67a245A7bEC64",
+		sendHook: "0xdbF538F10A25D146ede5EB1CFacb974bfaf01dC1",
+		adapter: "0x04E4aa141335888Aa99B0700A6281f673cE77A2F"
+	},
+	42161: {
+		spokePool: "0xe35e9842fceaCA96570B734083f4a58e8F7C5f2A",
+		sendHook: "0x4Fabd852bbffB6A3315eC3Fb8b04f2F03D3a3125",
+		adapter: "0x48AEfFb9A2DB3Ee887c8A728F90bA2A6102fCFb8"
+	}
+};
+Object.keys(acrossByChain).map(Number);
+function isCoreChain(chainId) {
+	return Object.hasOwn(acrossByChain, chainId);
+}
+/** The core on `chainId`; throws for a chain we have not checked, rather than guessing addresses. */
+function chainCore(chainId) {
+	if (!isCoreChain(chainId)) throw new Error(`chain ${chainId} is not one we know upstream's core on`);
+	return {
+		chainId,
+		...everywhere,
+		across: acrossByChain[chainId]
+	};
+}
+// ../../packages/account-core/src/hooks.ts
+init_parseAbiParameters();
+`${"00".repeat(52)}`;
+parseAbiParameters("address[] tokens, uint256[] amounts, address[] receivers");
+parseAbiParameters("address[] tokens, uint256[] amounts");
+// ../../packages/account-core/src/kyber.ts
+init_parseAbi();
+parseAbi([
+	"struct SwapDescriptionV2 { address srcToken; address dstToken; address[] srcReceivers; uint256[] srcAmounts; address[] feeReceivers; uint256[] feeAmounts; address dstReceiver; uint256 amount; uint256 minReturnAmount; uint256 flags; bytes permit; }",
+	"struct SwapExecutionParams { address callTarget; address approveTarget; bytes clientData; SwapDescriptionV2 desc; bytes targetData; }",
+	"function swap(SwapExecutionParams execution) payable returns (uint256 returnAmount, uint256 gasUsed)"
+]);
+// ../../packages/account-core/src/send.ts
+/**
+* Sending what the account holds to an address its owner names.
+*
+* Every other operation of ours ends on the owner's own address or account, so a wrong byte in it
+* could misplace funds but not hand them to a stranger. This one names a receiver freely: the
+* address is whatever the owner typed, and it is the whole of what stands between their funds and
+* somebody else's. So the template takes no receiver it can know to be a grave, and everything
+* around it (the API, the app, the relay) rebuilds the operation from the address the owner gave
+* and compares bytes.
+*/
+/**
+* How upstream's hooks on Base name the chain's own coin where a token address is expected
+* (`NATIVE_TOKEN()` of the fee and transfer hooks). A transfer of it carries value instead of
+* calling a token.
+*/
+var NATIVE_TOKEN = "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE";
 // ../../packages/account-core/src/userOp.ts
 init_decodeAbiParameters(), init_encodeAbiParameters(), init_getAddress(), init_fromHex(), init_keccak256(), init_pad(), init_parseAbiParameters(), init_slice(), init_toHex();
 var uint128 = (value) => pad$2(toHex(value), { size: 16 });
@@ -26959,11 +27056,6 @@ function decodePaymasterAndData(data) {
 		postOpGas
 	};
 }
-// ../../packages/account-core/src/hooks.ts
-init_parseAbiParameters();
-`${"00".repeat(52)}`;
-parseAbiParameters("address[] tokens, uint256[] amounts, address[] receivers");
-parseAbiParameters("address[] tokens, uint256[] amounts");
 // ../../packages/account-core/src/operation.ts
 /**
 * What upstream's paymaster is told. Superform's backend uses the same two limits on every
@@ -27039,59 +27131,6 @@ function signedOperation(operation, request, ownerSignature) {
 			proofSrc: [],
 			signature: ownerSignature
 		})
-	};
-}
-// ../../packages/account-core/src/chains.ts
-var everywhere = {
-	entryPoint: baseCore.entryPoint,
-	validator: baseCore.validator,
-	executor: baseCore.executor,
-	paymaster: baseCore.paymaster,
-	accountFactory: baseCore.accountFactory,
-	bootstrap: baseCore.bootstrap,
-	destinationValidator: baseCore.destinationValidator,
-	destinationExecutor: baseCore.destinationExecutor,
-	senderCreator: "0xBC6FB94D2f10A3B4349F592FFA80C4B7C97C1799",
-	hooks: baseCore.hooks
-};
-var acrossByChain = {
-	1: {
-		spokePool: "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
-		sendHook: "0x3FD1C727867f1733759D77B9Fb3395A8beA067ca",
-		adapter: "0xaa90922Bf3cBD191e48385e6F8b8Cd80A2C1f1D9"
-	},
-	10: {
-		spokePool: "0x6f26Bf09B1C792e3228e5467807a900A503c0281",
-		sendHook: "0x468e3c9bC33bC8705a8173523325CF55607fCf99",
-		adapter: "0x216e9f23619Ce120a9301347598a3bCE1Fd12A59"
-	},
-	4663: {
-		spokePool: "0xD29C85F15DF544bA632C9E25829fd29d767d7978",
-		sendHook: "0xB3d909e1837056dF6cadb7529c74E7400B87006C",
-		adapter: "0x8f0ebcBF5675b558f18FdADDF12CA158f48aB330"
-	},
-	8453: {
-		spokePool: "0x09aea4b2242abC8bb4BB78D537A67a245A7bEC64",
-		sendHook: "0xdbF538F10A25D146ede5EB1CFacb974bfaf01dC1",
-		adapter: "0x04E4aa141335888Aa99B0700A6281f673cE77A2F"
-	},
-	42161: {
-		spokePool: "0xe35e9842fceaCA96570B734083f4a58e8F7C5f2A",
-		sendHook: "0x4Fabd852bbffB6A3315eC3Fb8b04f2F03D3a3125",
-		adapter: "0x48AEfFb9A2DB3Ee887c8A728F90bA2A6102fCFb8"
-	}
-};
-Object.keys(acrossByChain).map(Number);
-function isCoreChain(chainId) {
-	return Object.hasOwn(acrossByChain, chainId);
-}
-/** The core on `chainId`; throws for a chain we have not checked, rather than guessing addresses. */
-function chainCore(chainId) {
-	if (!isCoreChain(chainId)) throw new Error(`chain ${chainId} is not one we know upstream's core on`);
-	return {
-		chainId,
-		...everywhere,
-		across: acrossByChain[chainId]
 	};
 }
 // ../../packages/account-core/src/emergency.ts
@@ -27327,30 +27366,6 @@ function emergencyOperation(core, context, steps) {
 		})))
 	});
 }
-// ../../packages/account-core/src/send.ts
-/**
-* Sending what the account holds to an address its owner names.
-*
-* Every other operation of ours ends on the owner's own address or account, so a wrong byte in it
-* could misplace funds but not hand them to a stranger. This one names a receiver freely: the
-* address is whatever the owner typed, and it is the whole of what stands between their funds and
-* somebody else's. So the template takes no receiver it can know to be a grave, and everything
-* around it (the API, the app, the relay) rebuilds the operation from the address the owner gave
-* and compares bytes.
-*/
-/**
-* How upstream's hooks on Base name the chain's own coin where a token address is expected
-* (`NATIVE_TOKEN()` of the fee and transfer hooks). A transfer of it carries value instead of
-* calling a token.
-*/
-var NATIVE_TOKEN = "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE";
-// ../../packages/account-core/src/kyber.ts
-init_parseAbi();
-parseAbi([
-	"struct SwapDescriptionV2 { address srcToken; address dstToken; address[] srcReceivers; uint256[] srcAmounts; address[] feeReceivers; uint256[] feeAmounts; address dstReceiver; uint256 amount; uint256 minReturnAmount; uint256 flags; bytes permit; }",
-	"struct SwapExecutionParams { address callTarget; address approveTarget; bytes clientData; SwapDescriptionV2 desc; bytes targetData; }",
-	"function swap(SwapExecutionParams execution) payable returns (uint256 returnAmount, uint256 gasUsed)"
-]);
 // ../../packages/account-chain/src/account.ts
 /**
 * Where the owner's account of this kind is, and whether it exists yet. The address comes from the
@@ -27461,11 +27476,18 @@ async function readHoldings(client, account, vaultAddress, atBlock) {
 	};
 }
 // ../../packages/account-chain/src/simulate.ts
-init_encodeFunctionData(), init_getAddress(), init_fromHex(), init_isAddressEqual(), init_parseAbi(), init_parseEventLogs(), init_toHex();
+init_encodeFunctionData(), init_getAddress(), init_fromHex(), init_isAddressEqual(), init_parseAbi(), init_parseEventLogs(), init_slice(), init_toHex();
 var balanceAbi = parseAbi(["function balanceOf(address holder) view returns (uint256)"]);
 var tokenAbi = parseAbi(["function transfer(address to, uint256 amount) returns (bool)", "function approve(address spender, uint256 amount) returns (bool)"]);
+parseAbi(["function deposit() payable"]);
 var transferAbi$1 = parseAbi(["event Transfer(address indexed from, address indexed to, uint256 value)"]);
 var nativeReceiptAbi = parseAbi(["event NativeFeePaid(address indexed payer, address indexed recipient, uint256 amount)"]);
+/** No address at all: what a 32-byte word of the pool's log reads as when it is not an address. */
+var NOT_AN_ADDRESS = "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF";
+/** An address as the pool logs it, a word with twelve empty bytes before it; anything else is nobody's. */
+function addressOfWord(word) {
+	return size$3(word) === 32 && hexToBigInt(slice$2(word, 0, 12)) === 0n ? getAddress(slice$2(word, 12)) : NOT_AN_ADDRESS;
+}
 /**
 * An address nobody holds a key to and no contract lives at, for a token to be sent to on trial:
 * twenty random bytes, new for every trial. Nothing is ever really sent to it. It is not a
@@ -27499,7 +27521,7 @@ var PROBE_GAS = {
 * An operation that carries creation code for an account that already exists is rejected by the
 * EntryPoint, so the sender has to read the account again right before it sends.
 */
-async function simulateExecution(client, entryPoint, account, callData, callGasLimit, feeHook, watch, probe) {
+async function simulateExecution(client, entryPoint, account, callData, callGasLimit, feeHook, watch, probe, bridgePool) {
 	const blockNumber = await client.getBlockNumber({ cacheTime: 0 });
 	const calls = [];
 	if (!account.deployed) calls.push({
@@ -27602,12 +27624,30 @@ async function simulateExecution(client, entryPoint, account, callData, callGasL
 			amount: log.args.amount
 		});
 	}
+	const deposits = bridgePool ? parseEventLogs({
+		abi: acrossSpokePoolAbi,
+		logs,
+		eventName: "FundsDeposited"
+	}).filter((log) => isAddressEqual(log.address, bridgePool)).map((log) => ({
+		depositor: addressOfWord(log.args.depositor),
+		recipient: addressOfWord(log.args.recipient),
+		inputToken: addressOfWord(log.args.inputToken),
+		outputToken: addressOfWord(log.args.outputToken),
+		inputAmount: log.args.inputAmount,
+		outputAmount: log.args.outputAmount,
+		destinationChainId: log.args.destinationChainId,
+		exclusiveRelayer: addressOfWord(log.args.exclusiveRelayer),
+		quoteTimestamp: log.args.quoteTimestamp,
+		fillDeadline: log.args.fillDeadline,
+		message: log.args.message
+	})) : void 0;
 	const ok = execution.status === "success";
 	return {
 		ok,
 		executionGas: execution.gasUsed,
 		creationGas: creation?.gasUsed ?? 0n,
 		movements,
+		...ok && deposits !== void 0 ? { deposits } : {},
 		...ok && received !== void 0 ? { received } : {},
 		...ok && passedOn !== void 0 ? { passedOn } : {},
 		...ok ? {} : { revertData: execution.data },
@@ -28112,6 +28152,191 @@ async function transferredTokens(client, holders, fromBlock, options = {}) {
 		span = span * 2n > widest ? widest : span * 2n;
 	}
 	return [...found.values()];
+}
+// ../web/src/ui/brandDrawing.ts
+/**
+* The brand's drawing: the wheel of a safe's door in a square frame, and the words "Safe by
+* Titan". Nothing in it is filled behind: the ground it stands on shows through, so the same
+* drawing serves the dark theme and the light one (the owner's word, 2026-12-19: no black tile).
+*
+* The wheel is drawn from the measures of the owner's second, plainer logo (2026-12-20), on a
+* tile of 100 units and centred on the hub: a thin ring on four spokes, four handles that widen
+* outwards and lie over the ring, and a plain hub. It is one metal throughout; the gold is kept
+* for the words "BY TITAN". The two words are the outlines of the lettering he supplied, in the
+* same units, so they stand beside the tile exactly as they do in the logo. Replace them with
+* the source file's own outlines when there is one; nothing else depends on their shape.
+*
+* Only the drawing's numbers and outlines live here, without React, so that the emergency exit
+* page (`apps/exit`), which is built without the app, draws the same logo from the same source.
+*/
+/** The hub, and the circle round it at which every spoke and handle begins. */
+var HUB = 5.18;
+/** The ring: its middle line and its thickness. */
+var RING = {
+	r: 16.15,
+	width: 2.5
+};
+/** A spoke, from the hub's clearing up into the ring, a little wider where it meets it. */
+var SPOKE = "M-1.52 -5.96L-1.52 -13.6Q-1.52 -14.5 -2.7 -15L2.7 -15Q1.52 -14.5 1.52 -13.6L1.52 -5.96A6.15 6.15 0 0 0 -1.52 -5.96Z";
+/** The shaft of a handle, from the hub's clearing outwards: it widens all the way. */
+var SHAFT = "M-1.27 -6.02L-2.86 -30.2H2.86L1.27 -6.02A6.15 6.15 0 0 0 -1.27 -6.02Z";
+/** What a handle ends in: a collar, and a cap with its corners cut. */
+var HANDLE_END = "M-2.93 -30.6H2.93V-31.45H-2.93ZM-3 -31.85H3V-33.3L1.6 -34.7H-1.6L-3 -33.3Z";
+/**
+* How far round each shaft the ring is cut away. The handles lie over the ring, as they do in
+* the owner's drawing; in one flat colour that is seen only if the ring stops a little short of
+* each handle's edge, or the wheel reads as one cast piece (his word, 2026-12-20).
+*/
+var SHAFT_GAP = .6;
+/** The word "Safe", to the right of a tile of 100 units. */
+var WORD_SAFE = "M244.72 66.10C243.53 66.05 242.46 65.93 241.61 65.75C241.42 65.70 241.12 65.64 240.94 65.61C240.66 65.56 240.18 65.43 239.42 65.23C238.63 65.01 237.26 64.48 236.44 64.07C235.45 63.58 234.57 63.05 233.40 62.24C230.87 60.50 228.29 57.26 227.11 54.35C225.09 49.34 225.15 44.03 227.29 39.37C227.49 38.93 228.28 37.57 228.70 36.94C231.61 32.58 236.25 29.73 241.93 28.84C244.43 28.44 247.46 28.43 249.69 28.80C252.82 29.32 255.15 30.16 257.65 31.66C259.45 32.74 261.53 34.66 262.61 36.25C262.70 36.39 262.81 36.55 262.85 36.60C263.39 37.35 263.92 38.23 264.23 38.91C264.32 39.08 264.40 39.25 264.42 39.29C264.47 39.38 264.77 40.08 264.77 40.11C264.77 40.12 264.80 40.20 264.83 40.28C264.94 40.50 265.27 41.41 265.40 41.82C265.43 41.94 265.48 42.08 265.50 42.14C265.61 42.42 265.94 43.75 266.05 44.37C266.09 44.64 266.16 44.98 266.19 45.15C266.40 46.32 266.51 49.84 266.35 50.04L266.28 50.12L251.78 50.12C239.54 50.12 237.27 50.13 237.22 50.17C236.98 50.37 237.61 52.27 238.31 53.46C240.10 56.48 242.93 57.96 246.90 57.96C250.63 57.96 253.38 56.62 254.88 54.07C255.08 53.73 255.21 53.64 255.42 53.67C255.48 53.68 255.88 53.73 256.31 53.76C256.73 53.80 257.32 53.86 257.61 53.90C257.90 53.94 258.23 53.98 258.35 53.99C258.46 54.00 259.00 54.05 259.54 54.11C262.52 54.43 263.78 54.55 264.72 54.62C265.56 54.68 265.61 54.72 265.41 55.16C265.36 55.27 265.29 55.43 265.26 55.52C264.95 56.27 264.43 57.34 264.23 57.66C262.90 59.77 260.99 61.71 259.08 62.87C258.35 63.32 257.43 63.83 256.94 64.05C255.80 64.58 255.25 64.79 254.25 65.08C252.30 65.64 250.83 65.91 248.94 66.05C248.05 66.12 245.72 66.15 244.72 66.10ZM135.35 66.07C134.29 66.04 133.76 66.01 133.37 65.96C133.24 65.95 132.81 65.90 132.42 65.86C132.02 65.82 131.54 65.76 131.35 65.72C131.15 65.68 130.93 65.64 130.85 65.63C130.54 65.59 129.52 65.39 129.08 65.29C128.14 65.08 127.68 64.94 126.02 64.38C125.04 64.04 123.92 63.53 122.54 62.77C120.62 61.73 118.69 60.07 117.33 58.30C116.37 57.06 115.66 55.68 114.99 53.78C114.74 53.06 114.49 51.97 114.34 50.89C114.24 50.12 114.19 50.16 115.19 50.12C115.47 50.11 116.12 50.08 116.63 50.05C117.14 50.03 118.12 49.98 118.81 49.95C119.50 49.92 120.48 49.87 121.01 49.84C121.53 49.81 122.46 49.77 123.06 49.75C123.67 49.73 124.50 49.70 124.89 49.69C125.32 49.67 125.65 49.67 125.71 49.69C125.81 49.73 125.91 49.91 125.91 50.04C125.91 50.32 126.33 51.53 126.61 52.06C127.80 54.29 130.02 55.86 133.02 56.57C136.06 57.30 140.00 57.05 142.54 55.97C145.95 54.52 147.36 51.34 145.63 49.00C144.62 47.64 142.56 46.74 138.57 45.90C137.12 45.59 136.73 45.51 136.14 45.38C135.84 45.31 135.45 45.22 135.27 45.18C135.08 45.14 134.80 45.08 134.63 45.04C134.31 44.97 133.65 44.83 132.82 44.65C131.27 44.33 129.75 43.95 128.55 43.58C125.80 42.73 124.16 42.06 122.75 41.22C118.39 38.60 116.38 35.24 116.46 30.70C116.51 27.89 117.36 25.27 118.86 23.26C120.70 20.80 123.16 18.99 126.44 17.69C126.55 17.64 126.75 17.56 126.90 17.50C127.21 17.38 128.49 16.96 128.97 16.82C130.05 16.52 131.80 16.19 133.22 16.04C133.57 16.00 133.96 15.95 134.08 15.93C135.04 15.78 137.54 15.73 139.24 15.82C142.67 16.02 145.74 16.66 148.33 17.73C148.87 17.96 149.00 18.01 149.44 18.22C150.23 18.60 151.66 19.47 152.36 20.00C154.60 21.68 156.43 24.15 157.22 26.55C157.58 27.65 157.95 29.77 157.82 29.99C157.73 30.12 157.72 30.12 154.76 30.35C154.27 30.38 153.57 30.44 153.19 30.48C152.82 30.52 152.39 30.56 152.23 30.57C152.08 30.58 151.43 30.63 150.81 30.68C150.18 30.72 149.50 30.77 149.29 30.78C149.09 30.80 148.64 30.84 148.29 30.87C147.36 30.97 146.99 30.98 146.91 30.89C146.87 30.85 146.78 30.62 146.71 30.38C146.07 28.24 144.62 26.71 142.30 25.73C140.52 24.98 137.70 24.62 135.46 24.88C132.98 25.15 131.57 25.58 130.25 26.46C127.83 28.08 127.58 31.19 129.74 32.89C130.75 33.69 132.72 34.43 135.58 35.10C136.54 35.33 136.95 35.42 138.20 35.66C138.65 35.74 139.60 35.94 140.26 36.08C140.54 36.14 140.97 36.22 141.23 36.27C142.04 36.42 143.35 36.70 144.27 36.92C145.25 37.16 145.43 37.20 145.82 37.30C146.59 37.50 147.26 37.72 148.58 38.16C149.00 38.30 149.74 38.60 150.07 38.75C150.74 39.07 152.06 39.75 152.37 39.95C154.21 41.10 155.27 42.09 156.25 43.55C157.28 45.09 157.76 46.28 158.09 48.14C158.26 49.10 158.28 51.36 158.12 52.07C158.10 52.15 158.06 52.39 158.03 52.59C157.80 54.16 157.04 56.10 156.11 57.50C155.20 58.87 154.82 59.35 154.00 60.14C153.02 61.10 151.53 62.19 150.14 62.97C149.78 63.16 148.36 63.87 148.15 63.96C148.04 64.00 147.82 64.09 147.68 64.14C147.16 64.35 146.78 64.49 146.38 64.62C146.01 64.75 145.75 64.83 144.88 65.08C144.75 65.12 144.52 65.18 144.39 65.20C144.25 65.23 144.02 65.29 143.88 65.33C143.61 65.40 142.69 65.58 141.94 65.72C141.72 65.75 141.29 65.81 141.00 65.84C140.70 65.87 140.25 65.92 140.00 65.95C139.04 66.05 137.04 66.11 135.35 66.07ZM173.67 66.03C173.34 66.01 172.95 65.99 172.81 65.97C170.97 65.73 169.79 65.43 168.21 64.80C166.19 64.00 164.08 62.23 163.09 60.51C161.81 58.29 161.38 56.16 161.64 53.33C161.76 52.02 162.36 50.26 163.02 49.28C164.42 47.19 166.32 45.75 169.07 44.68C169.31 44.58 169.57 44.48 169.67 44.44C170.29 44.18 171.60 43.80 172.59 43.60C174.85 43.15 176.14 42.97 178.51 42.79C179.03 42.75 179.62 42.71 179.84 42.69C180.06 42.67 180.67 42.64 181.21 42.62C181.75 42.60 182.45 42.56 182.78 42.53C183.10 42.50 183.69 42.46 184.08 42.44C184.47 42.42 185.18 42.38 185.65 42.35C186.13 42.32 186.60 42.30 186.71 42.29C187.05 42.27 187.07 42.24 187.05 41.67C186.98 39.97 186.18 38.54 184.82 37.69C182.93 36.50 178.86 36.31 176.28 37.30C174.79 37.87 173.84 38.67 173.23 39.90C172.98 40.39 172.94 40.43 172.61 40.37C172.48 40.35 172.24 40.31 172.08 40.30C171.92 40.27 171.66 40.23 171.52 40.21C171.37 40.18 171.04 40.12 170.78 40.09C170.24 40.01 169.62 39.91 168.90 39.79C168.63 39.74 168.26 39.68 168.09 39.66C167.92 39.64 167.65 39.60 167.51 39.58C167.36 39.55 167.04 39.50 166.80 39.47C166.56 39.44 166.25 39.39 166.12 39.36C165.98 39.34 165.68 39.29 165.44 39.26C165.20 39.23 164.89 39.18 164.75 39.15C164.61 39.12 164.27 39.07 164.00 39.03C163.27 38.93 163.28 38.94 163.44 38.24C163.97 36.11 165.31 34.10 167.23 32.56C168.01 31.93 169.40 31.10 170.62 30.52C173.04 29.38 176.18 28.72 179.97 28.55C181.78 28.47 183.44 28.61 185.76 29.01C187.65 29.34 188.94 29.74 190.36 30.42C190.77 30.62 190.87 30.68 191.54 31.06C195.61 33.43 197.71 37.28 197.92 42.76C197.94 43.27 197.96 46.79 197.96 50.93C197.96 55.16 197.97 58.54 197.99 59.00C198.05 60.36 198.13 61.90 198.21 63.03C198.30 64.55 198.30 65.06 198.20 65.14C198.13 65.18 197.58 65.19 193.10 65.19L188.08 65.19L188.03 65.11C187.94 64.98 187.74 63.07 187.65 61.62C187.61 60.94 187.59 60.80 187.50 60.80C187.48 60.80 187.13 61.12 186.74 61.51C185.86 62.37 185.12 62.99 184.26 63.56C184.13 63.65 183.96 63.76 183.88 63.81C183.30 64.20 182.19 64.75 181.48 65.00C180.69 65.28 180.23 65.42 179.29 65.65C177.79 66.02 175.98 66.14 173.67 66.03ZM205.86 65.13C205.81 65.07 205.80 63.93 205.80 51.49C205.79 39.59 205.79 37.90 205.74 37.84L205.69 37.76L203.04 37.76C200.30 37.76 200.24 37.76 200.19 37.62C200.17 37.57 200.16 35.83 200.17 33.76C200.18 30.13 200.18 29.97 200.24 29.91C200.30 29.85 200.41 29.84 202.95 29.85L205.60 29.85L205.68 29.78L205.76 29.70L205.76 28.69C205.76 27.81 205.85 26.07 205.92 25.25C206.04 24.05 206.48 22.49 207.01 21.45C207.63 20.22 208.07 19.58 208.95 18.64C209.76 17.78 211.19 16.80 212.27 16.35C212.45 16.27 212.66 16.18 212.73 16.15C212.95 16.05 214.11 15.68 214.36 15.63C214.49 15.60 214.71 15.54 214.85 15.51C216.63 15.02 220.15 14.91 222.48 15.26C222.60 15.28 222.96 15.33 223.27 15.38C224.61 15.58 226.24 15.99 226.35 16.15C226.43 16.26 226.43 23.79 226.36 23.89C226.30 23.97 226.18 23.96 225.63 23.81C222.67 23.03 220.05 22.99 218.62 23.70C217.36 24.32 216.65 25.53 216.49 27.30C216.42 28.10 216.44 29.69 216.53 29.77C216.61 29.84 216.75 29.84 224.11 29.85C225.08 29.85 225.11 29.85 225.18 29.93L225.25 30.00L225.24 33.79C225.22 37.60 225.21 37.66 225.11 37.72C225.08 37.73 223.14 37.74 220.81 37.75C216.80 37.75 216.56 37.75 216.50 37.81C216.44 37.87 216.43 38.54 216.43 51.47L216.42 65.07L216.34 65.13C216.23 65.23 205.95 65.22 205.86 65.13ZM179.46 57.75C180.55 57.60 181.63 57.29 182.43 56.91C185.05 55.68 186.42 54.09 187.01 51.60L187.11 51.18L187.10 50.07C187.09 48.84 187.09 48.85 186.96 48.82C186.76 48.77 184.44 48.91 183.12 49.05C178.54 49.55 176.16 50.07 174.65 50.88C173.70 51.39 172.98 52.20 172.72 53.05C172.59 53.49 172.58 54.48 172.71 54.89C173.19 56.43 174.84 57.54 176.98 57.77C177.18 57.79 177.39 57.81 177.46 57.82C177.74 57.85 179.08 57.81 179.46 57.75ZM255.00 43.67C255.04 43.62 255.06 43.56 255.04 43.51C255.03 43.47 254.98 43.25 254.92 43.02C254.39 40.93 253.28 39.32 251.62 38.21C251.39 38.06 251.18 37.92 251.14 37.89C250.84 37.69 249.64 37.13 249.51 37.13C249.49 37.13 249.33 37.08 249.15 37.03C248.72 36.90 248.03 36.75 247.61 36.71C247.42 36.69 247.15 36.66 247.01 36.64C245.50 36.44 243.21 36.84 241.72 37.55C239.94 38.41 238.67 39.70 237.80 41.53C237.36 42.47 237.04 43.58 237.18 43.72C237.24 43.77 237.83 43.78 246.08 43.77L254.93 43.76L255.00 43.67Z";
+/** The words "BY TITAN", under it. */
+var WORD_BY_TITAN = "M116.95 85.23C116.91 85.21 116.86 85.16 116.84 85.11C116.79 84.99 116.79 71.84 116.84 71.72C116.85 71.67 116.90 71.62 116.93 71.61C117.03 71.57 123.44 71.58 123.82 71.62C125.35 71.80 126.11 72.09 126.81 72.77C128.25 74.19 128.01 76.85 126.35 77.82C126.02 78.01 126.00 78.14 126.30 78.23C127.01 78.44 127.69 79.00 128.11 79.72C128.62 80.62 128.52 82.38 127.90 83.30C127.20 84.35 126.23 84.88 124.47 85.19C124.11 85.25 117.09 85.29 116.95 85.23ZM143.47 85.18L143.39 85.09L143.40 82.48L143.40 79.87L143.32 79.70C143.27 79.60 142.95 79.09 142.60 78.57C141.18 76.43 140.47 75.36 140.40 75.23C140.21 74.91 139.75 74.19 139.24 73.42C138.93 72.96 138.66 72.54 138.63 72.48C138.59 72.41 138.49 72.24 138.39 72.10C138.23 71.86 138.17 71.69 138.25 71.65C138.27 71.64 138.92 71.62 139.70 71.62C141.25 71.61 141.23 71.61 141.36 71.81C141.39 71.85 141.54 72.11 141.70 72.38C141.86 72.65 142.05 72.96 142.12 73.07C142.33 73.37 143.13 74.65 143.47 75.21C143.77 75.71 144.16 76.32 144.56 76.91C144.85 77.33 144.89 77.33 145.22 76.81C145.31 76.68 145.58 76.24 145.83 75.85C146.59 74.66 146.68 74.53 147.33 73.47C148.11 72.23 148.42 71.76 148.54 71.66C148.67 71.56 151.39 71.55 151.49 71.65C151.57 71.73 151.54 71.85 151.37 72.06C151.30 72.16 150.99 72.61 150.69 73.07C150.39 73.52 150.02 74.07 149.88 74.28C149.73 74.49 149.39 75.01 149.13 75.42C148.86 75.84 148.52 76.36 148.36 76.58C148.04 77.04 147.65 77.61 146.96 78.66C146.70 79.05 146.43 79.46 146.35 79.57L146.22 79.75L146.21 82.39C146.21 83.84 146.20 85.06 146.19 85.11C146.15 85.25 146.05 85.26 144.78 85.27L143.56 85.27L143.47 85.18ZM176.02 85.23C175.88 85.18 175.88 85.20 175.87 79.55C175.86 76.51 175.85 74.01 175.83 73.98C175.77 73.86 175.65 73.85 173.70 73.84L171.74 73.84L171.67 73.75C171.56 73.64 171.56 71.74 171.66 71.65C171.71 71.59 175.87 71.56 180.90 71.58C182.89 71.59 182.95 71.59 183.01 71.66C183.12 71.77 183.12 73.69 183.02 73.79C182.95 73.84 182.82 73.85 180.86 73.84C179.08 73.84 178.77 73.84 178.71 73.89C178.64 73.94 178.64 73.99 178.63 79.54L178.62 85.14L178.54 85.21C178.46 85.28 176.19 85.29 176.02 85.23ZM194.68 85.24C194.32 85.23 194.27 85.22 194.21 85.16C194.13 85.07 194.11 71.85 194.19 71.70C194.25 71.59 194.25 71.59 195.60 71.58L196.81 71.56L196.90 71.65L196.98 71.73L196.97 78.43C196.96 82.12 196.95 85.15 196.94 85.16C196.87 85.27 196.34 85.29 194.68 85.24ZM228.76 85.20C228.66 85.10 228.67 85.08 228.85 84.70C229.19 84.01 229.51 83.30 229.66 82.91C229.75 82.69 229.97 82.19 230.15 81.80C230.33 81.41 230.59 80.82 230.73 80.50C230.87 80.17 231.03 79.79 231.10 79.64C231.45 78.84 231.62 78.45 231.70 78.29C231.74 78.19 231.84 77.97 231.91 77.80C232.27 76.93 232.35 76.74 232.59 76.21C232.68 76.04 232.79 75.79 232.85 75.67C232.90 75.54 232.98 75.38 233.01 75.30C233.05 75.22 233.12 75.05 233.18 74.91C233.24 74.78 233.39 74.44 233.52 74.16C233.64 73.88 233.79 73.53 233.86 73.38C234.09 72.83 234.13 72.72 234.26 72.42C234.46 71.92 234.57 71.70 234.64 71.64C234.72 71.57 237.21 71.56 237.36 71.63C237.47 71.68 237.77 72.29 238.09 73.08C238.20 73.33 238.33 73.66 238.39 73.80C238.46 73.95 238.55 74.18 238.60 74.31C238.74 74.66 238.80 74.78 239.03 75.27C239.15 75.51 239.24 75.72 239.24 75.73C239.24 75.74 239.28 75.83 239.32 75.93C239.52 76.36 239.67 76.69 239.81 77.04C239.90 77.24 240.21 77.93 240.50 78.57C241.06 79.78 241.24 80.17 241.35 80.47C241.46 80.76 241.61 81.11 241.80 81.50C242.02 81.97 242.23 82.44 242.23 82.47C242.23 82.50 242.36 82.81 242.84 83.88C242.96 84.15 243.13 84.54 243.21 84.75C243.44 85.31 243.55 85.27 241.87 85.26C240.28 85.25 240.44 85.29 240.24 84.78C239.92 83.97 239.66 83.35 239.44 82.87C239.35 82.68 239.25 82.44 239.22 82.33C239.12 81.99 239.41 82.01 235.99 82.03C233.41 82.04 232.98 82.04 232.92 82.09C232.83 82.15 232.78 82.24 232.54 82.82C232.46 83.04 232.33 83.34 232.26 83.51C232.19 83.67 232.10 83.89 232.06 83.98C232.03 84.08 231.93 84.32 231.85 84.51C231.77 84.70 231.68 84.93 231.65 85.02C231.56 85.27 231.55 85.27 230.10 85.27C228.88 85.27 228.83 85.26 228.76 85.20ZM254.22 85.24C254.04 85.18 254.05 85.67 254.04 78.43C254.04 71.88 254.04 71.74 254.11 71.66L254.17 71.58L255.42 71.58C256.87 71.60 256.80 71.58 257.07 71.95C257.18 72.09 257.42 72.38 257.59 72.59C257.77 72.80 258.09 73.20 258.31 73.47C258.54 73.74 258.87 74.15 259.05 74.37C259.24 74.59 259.52 74.94 259.68 75.14C260.36 76.00 260.95 76.73 261.23 77.06C261.55 77.43 262.23 78.26 262.93 79.13C263.16 79.42 263.45 79.77 263.57 79.91C263.69 80.04 263.88 80.26 263.99 80.40C264.27 80.75 264.30 80.77 264.39 80.68C264.44 80.62 264.45 80.21 264.45 76.24C264.44 71.90 264.45 71.73 264.56 71.64C264.64 71.57 266.96 71.56 267.03 71.63C267.12 71.72 267.12 85.15 267.03 85.22C266.96 85.27 266.36 85.28 265.16 85.24L264.48 85.22L264.37 85.09C264.31 85.02 264.14 84.81 263.98 84.62C263.83 84.42 263.60 84.15 263.48 84.00C262.97 83.38 262.85 83.23 262.20 82.37C262.04 82.15 261.75 81.79 261.55 81.55C261.36 81.32 261.05 80.93 260.86 80.69C260.68 80.46 260.44 80.16 260.34 80.03C259.91 79.53 259.51 79.02 258.96 78.32C258.65 77.92 258.15 77.30 257.86 76.96C257.57 76.61 257.27 76.24 257.19 76.14C257.11 76.03 257.00 75.91 256.95 75.86C256.74 75.71 256.75 75.47 256.75 80.50C256.75 83.02 256.74 85.10 256.73 85.14C256.71 85.17 256.67 85.22 256.63 85.23C256.55 85.26 254.30 85.27 254.22 85.24ZM212.93 85.17C212.87 85.11 212.87 84.67 212.87 79.58C212.87 73.74 212.87 73.90 212.70 73.86C212.66 73.85 211.73 73.84 210.64 73.84L208.66 73.84L208.60 73.77C208.54 73.69 208.54 73.60 208.54 72.77C208.55 71.80 208.57 71.64 208.69 71.60C208.79 71.57 219.80 71.57 219.89 71.60C220.02 71.65 220.03 71.76 220.04 72.76C220.04 73.70 220.04 73.72 219.97 73.79C219.89 73.85 219.82 73.86 217.82 73.85C215.84 73.84 215.75 73.84 215.68 73.91C215.62 73.97 215.62 74.16 215.61 79.54C215.61 83.12 215.59 85.13 215.57 85.17C215.52 85.27 213.01 85.27 212.93 85.17ZM124.15 82.95C125.09 82.67 125.62 82.07 125.66 81.25C125.70 80.32 125.12 79.62 124.03 79.32C123.61 79.21 119.70 79.17 119.59 79.28C119.45 79.42 119.45 82.85 119.59 82.99C119.70 83.10 123.77 83.07 124.15 82.95ZM238.06 79.89C238.14 79.82 238.13 79.74 237.97 79.37C237.89 79.18 237.80 78.95 237.76 78.85C237.73 78.75 237.64 78.54 237.57 78.38C237.44 78.09 237.26 77.65 237.13 77.32C237.09 77.23 237.01 77.03 236.93 76.86C236.76 76.46 236.58 76.01 236.48 75.76C236.13 74.85 235.98 74.66 235.86 74.96C235.84 75.01 235.69 75.35 235.52 75.71C235.36 76.07 235.23 76.37 235.23 76.39C235.23 76.40 235.19 76.50 235.15 76.61C235.10 76.72 235.00 76.95 234.93 77.13C234.86 77.30 234.70 77.66 234.58 77.94C234.46 78.21 234.28 78.63 234.17 78.87C234.07 79.11 233.95 79.39 233.91 79.50C233.81 79.72 233.80 79.87 233.88 79.92C233.98 79.98 237.99 79.95 238.06 79.89ZM123.06 77.15C124.06 77.08 124.66 76.70 124.92 75.97C125.21 75.17 124.86 74.31 124.11 73.98C123.61 73.76 122.55 73.68 120.43 73.72C119.39 73.74 119.49 73.62 119.48 74.83C119.47 76.31 119.51 77.00 119.60 77.09C119.67 77.17 119.69 77.17 121.13 77.18C121.93 77.18 122.80 77.16 123.06 77.15Z";
+// src/brand.ts
+/**
+* The logo of Safe by Titan, drawn as the app draws it (`apps/web/src/ui/Brand.tsx`) from the
+* same numbers and outlines: the wheel of a safe's door in a square frame, nothing filled behind
+* it, and the words beside it. Its colours are the theme's (`--brand-*` in style.css).
+*/
+var SVG = "http://www.w3.org/2000/svg";
+function svg(tag, attributes) {
+	const element = document.createElementNS(SVG, tag);
+	for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, String(value));
+	return element;
+}
+var masks = 0;
+/** The wheel about its own centre: the ring with four spokes, four handles over it, and the hub. */
+function wheel() {
+	const cut = `exit-cut-${++masks}`;
+	const turning = svg("g", { class: "safe__turn" });
+	const mask = svg("mask", {
+		id: cut,
+		maskUnits: "userSpaceOnUse",
+		x: -20,
+		y: -20,
+		width: 40,
+		height: 40
+	});
+	mask.append(svg("rect", {
+		x: -20,
+		y: -20,
+		width: 40,
+		height: 40,
+		fill: "#fff"
+	}));
+	for (const turn of [
+		45,
+		135,
+		225,
+		315
+	]) mask.append(svg("path", {
+		d: SHAFT,
+		fill: "#000",
+		stroke: "#000",
+		"stroke-width": SHAFT_GAP * 2,
+		transform: `rotate(${turn})`
+	}));
+	turning.append(mask, svg("circle", {
+		class: "safe__ring",
+		r: RING.r,
+		"stroke-width": RING.width,
+		mask: `url(#${cut})`
+	}), ...[
+		0,
+		90,
+		180,
+		270
+	].map((turn) => svg("path", {
+		class: "safe__metal",
+		d: SPOKE,
+		transform: `rotate(${turn})`
+	})), ...[
+		45,
+		135,
+		225,
+		315
+	].map((turn) => svg("path", {
+		class: "safe__metal",
+		d: SHAFT + HANDLE_END,
+		transform: `rotate(${turn})`
+	})));
+	return [turning, svg("circle", {
+		class: "safe__metal",
+		r: HUB
+	})];
+}
+/** The tile: a frame open to the ground, and the wheel in the middle of it. */
+function tile() {
+	const centre = svg("g", { transform: "translate(50 50)" });
+	centre.append(...wheel());
+	return [svg("rect", {
+		class: "safe__tile",
+		x: 1,
+		y: 1,
+		width: 98,
+		height: 98
+	}), centre];
+}
+/** The tile with the words "Safe" and "BY TITAN" beside it, as in the app's bar. */
+function lockup(height) {
+	const element = svg("svg", {
+		class: "logo",
+		viewBox: `0 0 267 100`,
+		width: height * 267 / 100,
+		height,
+		role: "img",
+		"aria-label": "Safe by Titan"
+	});
+	element.append(...tile(), svg("path", {
+		class: "safe__word",
+		d: WORD_SAFE,
+		"fill-rule": "evenodd"
+	}), svg("path", {
+		class: "safe__by",
+		d: WORD_BY_TITAN,
+		"fill-rule": "evenodd"
+	}));
+	return element;
+}
+/** How long the wheel takes to turn a quarter and rest: `--turn-period` in style.css says the same. */
+var TURN_PERIOD_MS = 1250;
+/**
+* The app's loader: the tile alone, its wheel turned a quarter at a time. The page draws itself
+* again after every step, so a new loader picks up the turn where the clock has it; otherwise
+* each redraw would start the wheel over and it would jerk.
+*/
+function loader(size) {
+	const element = svg("svg", {
+		class: "logo logo--turning",
+		viewBox: "0 0 100 100",
+		width: size,
+		height: size,
+		"aria-hidden": "true",
+		style: `--turn-delay: -${Math.round(performance.now() % TURN_PERIOD_MS)}ms`
+	});
+	element.append(...tile());
+	return element;
+}
+/** The switch between the themes, as the app's bar draws it: a sun in the dark, a moon in the light. */
+function themeIcon(theme) {
+	const element = svg("svg", {
+		viewBox: "0 0 16 16",
+		fill: "none",
+		stroke: "currentColor",
+		"stroke-width": 1.4,
+		"stroke-linecap": "round",
+		"aria-hidden": "true"
+	});
+	if (theme === "dark") element.append(svg("circle", {
+		cx: 8,
+		cy: 8,
+		r: 3
+	}), svg("path", { d: "M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1" }));
+	else element.append(svg("path", {
+		d: "M13.4 9.6A5.8 5.8 0 0 1 6.4 2.6a5.8 5.8 0 1 0 7 7z",
+		"stroke-linejoin": "round"
+	}));
+	return element;
 }
 // \0virtual:titan-exit-scope
 var _virtual_titan_exit_scope_default = {
@@ -29929,8 +30154,8 @@ var _virtual_titan_exit_scope_default = {
 		}
 	],
 	"build": {
-		"version": "1.0.6",
-		"commit": "12a856f32cdb"
+		"version": "1.1.0",
+		"commit": "bd65b0e67af3"
 	}
 };
 // ../../node_modules/.pnpm/viem@2.58.4_typescript@7.0.2_zod@4.6.7/node_modules/viem/_esm/op-stack/contracts.js
@@ -30309,7 +30534,10 @@ function explorerTx(explorer, hash) {
 }
 var WORDS = {
 	en: {
-		title: "Titan — emergency exit",
+		title: "Safe by Titan — emergency exit",
+		heading: "Emergency exit",
+		toLight: "Light theme",
+		toDark: "Dark theme",
 		lede: "This page takes everything on your Titan smart accounts to your own wallet address, without Titan's servers.",
 		how: [
 			"It reads the blockchain through public nodes (you can pick others under “Nodes and sources” below), builds the operation itself, and you sign and send it with your own wallet.",
@@ -30318,7 +30546,7 @@ var WORDS = {
 		],
 		noTitan: "Nothing here talks to Titan. If this page asks you for a seed phrase or a private key, it is not ours: close it.",
 		language: "Язык: русский",
-		step1: "1. Connect the wallet you use with Titan",
+		step1: "Connect the wallet you use with Titan",
 		noWallet: "No wallet found in this browser. Open this page in a browser with a wallet extension (MetaMask, Rabby, Coinbase Wallet…), or in the built-in browser of a mobile wallet app.",
 		browserWallet: "Browser wallet",
 		connecting: "Waiting for the wallet…",
@@ -30326,7 +30554,7 @@ var WORDS = {
 		reconnect: "Use another address",
 		connectFailed: (why) => `The wallet did not connect: ${why}`,
 		ownerContract: "This address is a contract (for example a Safe), not an address with a key. Titan accounts belong to addresses with a key; this page cannot take funds out for a contract.",
-		step2: "2. What is on your accounts",
+		step2: "What is on your accounts",
 		step2Hint: "Every network is checked for both of your accounts: the main account, where your funds live, and the transit account, which deposits from your own wallet pass through.",
 		scanning: "Reading the network…",
 		scanFailed: (why) => `Could not read the network (${why}). Try again, or pick another node under “Nodes and sources”.`,
@@ -30410,7 +30638,10 @@ var WORDS = {
 		talksTo: "This page sends nothing anywhere except requests to the blockchain nodes above and, when you press “Find all tokens”, to Blockscout."
 	},
 	ru: {
-		title: "Titan — аварийный выход",
+		title: "Safe by Titan — аварийный выход",
+		heading: "Аварийный выход",
+		toLight: "Светлая тема",
+		toDark: "Тёмная тема",
 		lede: "Эта страница забирает всё с ваших смарт‑аккаунтов Titan на адрес вашего кошелька — без серверов Titan.",
 		how: [
 			"Она читает блокчейн через общедоступные узлы (их можно сменить в разделе «Узлы и источники» внизу), сама собирает операцию, а подписываете и отправляете её вы своим кошельком.",
@@ -30419,7 +30650,7 @@ var WORDS = {
 		],
 		noTitan: "Ничто здесь не обращается к Titan. Если страница просит у вас сид‑фразу или приватный ключ — это не наша страница: закройте её.",
 		language: "Language: English",
-		step1: "1. Подключите кошелёк, с которым вы пользуетесь Titan",
+		step1: "Подключите кошелёк, с которым вы пользуетесь Titan",
 		noWallet: "В этом браузере нет кошелька. Откройте страницу в браузере с расширением‑кошельком (MetaMask, Rabby, Coinbase Wallet…) или во встроенном браузере мобильного кошелька.",
 		browserWallet: "Кошелёк браузера",
 		connecting: "Ждём кошелёк…",
@@ -30427,7 +30658,7 @@ var WORDS = {
 		reconnect: "Другой адрес",
 		connectFailed: (why) => `Кошелёк не подключился: ${why}`,
 		ownerContract: "Этот адрес — контракт (например, Safe), а не адрес с ключом. Аккаунты Titan принадлежат адресам с ключом; для контракта эта страница забрать средства не может.",
-		step2: "2. Что лежит на ваших аккаунтах",
+		step2: "Что лежит на ваших аккаунтах",
 		step2Hint: "В каждой сети проверяются оба ваших аккаунта: основной, где лежат деньги, и транзитный, через который проходят депозиты с вашего кошелька.",
 		scanning: "Читаем сеть…",
 		scanFailed: (why) => `Не удалось прочитать сеть (${why}). Попробуйте ещё раз или выберите другой узел в разделе «Узлы и источники».`,
@@ -31046,6 +31277,21 @@ var hostOf = (url) => {
 		return url;
 	}
 };
+var THEME_KEY = "titan-exit:theme";
+/** The browser's own bar, in the page's ground. */
+var GROUND = {
+	dark: "#181b1f",
+	light: "#f1f2f4"
+};
+var currentTheme = () => document.documentElement.dataset.theme === "light" ? "light" : "dark";
+function setTheme(theme) {
+	if (theme === "light") document.documentElement.dataset.theme = "light";
+	else delete document.documentElement.dataset.theme;
+	document.querySelector("meta[name=\"theme-color\"]")?.setAttribute("content", GROUND[theme]);
+	try {
+		localStorage.setItem(THEME_KEY, theme);
+	} catch {}
+}
 function h(tag, props = null, ...children) {
 	const element = document.createElement(tag);
 	for (const [key, value] of Object.entries(props ?? {})) {
@@ -31083,53 +31329,72 @@ function render() {
 	}
 }
 function header() {
-	return h("header", { class: "top" }, h("h1", { class: "top__title" }, words().title), h("button", {
-		class: "quiet-button",
+	const w = words();
+	const other = currentTheme() === "dark" ? "light" : "dark";
+	const themeWord = other === "light" ? w.toLight : w.toDark;
+	return h("header", { class: "bar" }, h("div", { class: "bar__brand" }, lockup(40)), h("div", { class: "bar__tools" }, h("button", {
+		class: "tool tool--theme",
+		"data-testid": "theme",
+		"aria-label": themeWord,
+		title: themeWord,
+		onclick: () => {
+			setTheme(other);
+			render();
+		}
+	}, themeIcon(currentTheme())), h("button", {
+		class: "tool",
 		"data-testid": "lang",
 		onclick: () => {
 			state.lang = state.lang === "ru" ? "en" : "ru";
 			localStorage.setItem("titan-exit:lang", state.lang);
 			render();
 		}
-	}, words().language));
+	}, w.language)));
 }
+/** The head of a step: its number in a ring, and its name. */
+var stepHead = (number, title) => h("h2", { class: "band__head" }, h("span", { class: "band__n" }, String(number)), h("span", null, title));
+/** A line that is waiting on the network or the wallet: the app's loader, and what it waits for. */
+var waiting = (text) => h("div", { class: "status busy" }, loader(18), h("p", null, text));
 function intro() {
 	const w = words();
-	return h("section", { class: "band intro" }, h("p", { class: "lede" }, w.lede), h("ul", { class: "points" }, w.how.map((line) => h("li", null, line))), h("p", { class: "warn" }, w.noTitan));
+	return h("section", { class: "hero" }, h("h1", { class: "title" }, w.heading), h("p", { class: "lede" }, w.lede), h("ul", { class: "points" }, w.how.map((line) => h("li", null, line))), h("p", { class: "notice notice--caution" }, w.noTitan));
 }
 function connectStep() {
 	const w = words();
 	const body = [];
-	if (state.owner) body.push(h("p", {
+	if (state.owner) body.push(h("div", { class: "owner-row" }, h("p", {
 		class: "owner",
 		"data-testid": "owner"
-	}, w.connectedAs(state.owner)), h("button", {
-		class: "quiet-button",
+	}, h("span", {
+		class: "pip",
+		"aria-hidden": "true"
+	}), h("span", null, w.connectedAs(state.owner))), h("button", {
+		class: "btn btn--line btn--small",
 		disabled: state.sendingNow,
 		onclick: () => connectWith(state.provider, true)
-	}, w.reconnect));
-	else if (state.wallets === void 0 || state.connecting) body.push(h("p", { class: "muted" }, w.connecting));
-	else if (state.wallets.length === 0) body.push(h("p", { class: "warn" }, location.protocol === "file:" ? w.noWalletFile : w.noWallet));
+	}, w.reconnect)));
+	else if (state.wallets === void 0 || state.connecting) body.push(waiting(w.connecting));
+	else if (state.wallets.length === 0) body.push(h("p", { class: "notice notice--caution" }, location.protocol === "file:" ? w.noWalletFile : w.noWallet));
 	else body.push(h("div", { class: "wallets" }, state.wallets.map((offer) => h("button", {
-		class: "wallet",
+		class: "btn wallet",
 		"data-testid": `wallet-${offer.id}`,
 		onclick: () => connectWith(offer.provider, false)
 	}, offer.icon ? h("img", {
 		src: offer.icon,
 		alt: "",
-		width: 20,
-		height: 20
+		width: 22,
+		height: 22
 	}) : null, offer.name || w.browserWallet))));
-	if (state.connectError) body.push(h("p", { class: "bad" }, w.connectFailed(state.connectError)));
-	return h("section", { class: "band" }, h("h2", null, w.step1), ...body);
+	if (state.connectError) body.push(h("p", { class: "notice notice--bad" }, w.connectFailed(state.connectError)));
+	return h("section", { class: "band" }, stepHead(1, w.step1), h("div", { class: "card card--pad" }, ...body));
 }
 function chainsStep() {
 	const w = words();
-	if (!state.owner) return h("section", { class: "band muted-band" }, h("h2", null, w.step2));
-	return h("section", { class: "band" }, h("h2", null, w.step2), h("p", { class: "muted" }, w.step2Hint), EXIT_CHAINS.map((chain) => chainBlock(chain)), nothingAnywhere() ? h("p", {
-		class: "warn",
+	if (!state.owner) return h("section", { class: "band band--later" }, stepHead(2, w.step2));
+	return h("section", { class: "band" }, stepHead(2, w.step2), h("p", { class: "band__hint" }, w.step2Hint), nothingAnywhere() ? h("p", {
+		class: "notice notice--caution",
 		"data-testid": "nothing-anywhere"
-	}, w.nothingAnywhere) : null);
+	}, w.nothingAnywhere) : null, h("div", { class: "nets" }, EXIT_CHAINS.map((chain) => chainBlock(chain))));
 }
 /** Every network read, and nothing on any of them. */
 function nothingAnywhere() {
@@ -31143,20 +31408,17 @@ function chainBlock(chain) {
 	const view = viewOf(chain);
 	const rpc = rpcOf(chain);
 	const own = !chain.rpcs.includes(rpc);
-	const content = [h("p", {
-		class: own ? "warn small" : "muted small",
-		"data-testid": `node-${chain.id}`
-	}, own ? w.ownNode(hostOf(rpc)) : w.node(hostOf(rpc)))];
-	if (view.status === "scanning" || view.status === "idle") content.push(h("p", { class: "muted" }, w.scanning));
+	const content = [];
+	if (view.status === "scanning" || view.status === "idle") content.push(waiting(w.scanning));
 	if (view.status === "error" && view.error) content.push(h("p", {
-		class: "bad",
+		class: "notice notice--bad",
 		"data-testid": `error-${chain.id}`
 	}, "wrongNetwork" in view.error ? w.wrongNode(chain.name, String(view.error.wrongNetwork)) : w.scanFailed(view.error.message)));
 	if (view.status === "ready" && view.scan) {
-		if (view.scan.ownerKind === "contract") content.push(h("p", { class: "bad" }, w.ownerContract));
+		if (view.scan.ownerKind === "contract") content.push(h("p", { class: "notice notice--bad" }, w.ownerContract));
 		const shown = view.scan.plans.filter(({ plan }) => hasAnything(plan));
 		if (shown.length === 0) content.push(h("p", {
-			class: "muted",
+			class: "quiet",
 			"data-testid": `empty-${chain.id}`
 		}, w.nothingOnChain));
 		for (const { kind, plan } of shown) content.push(accountBlock(chain, view, kind, plan));
@@ -31165,17 +31427,20 @@ function chainBlock(chain) {
 	}
 	if (view.status === "ready" || view.status === "error") content.push(moreTokens(chain, view));
 	return h("article", {
-		class: "net",
+		class: "card net",
 		"data-testid": `chain-${chain.id}`
-	}, h("header", { class: "net__head" }, h("h3", null, chain.name), h("button", {
-		class: "quiet-button",
+	}, h("header", { class: "net__head" }, h("div", { class: "net__name" }, h("h3", null, chain.name), h("p", {
+		class: own ? "net__node net__node--own" : "net__node",
+		"data-testid": `node-${chain.id}`
+	}, own ? w.ownNode(hostOf(rpc)) : w.node(hostOf(rpc)))), h("button", {
+		class: "btn btn--line btn--small",
 		"data-testid": `rescan-${chain.id}`,
 		disabled: view.status === "scanning",
 		onclick: () => {
 			if (view.sending?.result) view.sending = void 0;
 			scan(chain);
 		}
-	}, w.rescan)), ...content);
+	}, w.rescan)), h("div", { class: "net__body" }, ...content));
 }
 var hasAnything = (plan) => plan.steps.length > 0 || plan.skipped.length > 0 || plan.holdings.unreadable.length > 0 || plan.holdings.vaults.some((vault) => vault.pendingShares > 0n);
 var knownVault = (chain, address) => [...chain.requestVaults, ...chain.redeemVaults].some((entry) => isAddressEqual(entry.vault, address));
@@ -31222,16 +31487,16 @@ function accountBlock(chain, view, kind, plan) {
 	const scanned = view.scan;
 	const native = chain.chain.nativeCurrency.symbol;
 	const owner = state.owner;
-	const parts = [h("p", { class: "acct__head" }, h("strong", null, kind === "account" ? w.accountMain : w.accountTransit), " ", link(explorerAddress(chain.explorer, plan.state.address), plan.state.address), plan.state.deployed ? null : h("span", { class: "muted" }, ` — ${w.notCreated}`))];
+	const parts = [h("p", { class: "acct__head" }, h("strong", null, kind === "account" ? w.accountMain : w.accountTransit), " ", h("span", { class: "addr" }, link(explorerAddress(chain.explorer, plan.state.address), plan.state.address)), plan.state.deployed ? null : h("span", { class: "quiet" }, ` — ${w.notCreated}`))];
 	for (const vault of plan.holdings.vaults) {
 		if (vault.pendingShares === 0n) continue;
 		const name = vaultName(chain, vault.vault);
 		if (vault.cancelRequested) {
-			parts.push(h("p", { class: "note" }, w.cancelling(name)));
+			parts.push(h("p", { class: "notice" }, w.cancelling(name)));
 			continue;
 		}
 		const key = vault.vault.toLowerCase();
-		parts.push(h("div", { class: "note" }, h("p", null, w.pending(fmt(vault.pendingShares, tokenOf(view, vault.vault).decimals), name)), h("label", { class: "check" }, h("input", {
+		parts.push(h("div", { class: "notice" }, h("p", null, w.pending(fmt(vault.pendingShares, tokenOf(view, vault.vault).decimals), name)), h("label", { class: "check" }, h("input", {
 			type: "checkbox",
 			"data-testid": `cancel-${chain.id}-${kind}`,
 			checked: view.cancel.has(key),
@@ -31241,34 +31506,35 @@ function accountBlock(chain, view, kind, plan) {
 				else view.cancel.delete(key);
 				scan(chain);
 			}
-		}), " ", w.pendingCancel)));
+		}), h("span", null, w.pendingCancel))));
 	}
 	const runs = plan.simulation?.ok === true;
 	const steps = runs ? plan.steps : [];
 	const skipped = runs ? plan.skipped : [...plan.skipped, ...plan.steps.map((step) => [step])];
-	if (steps.length > 0) parts.push(h("p", null, w.willDo), h("ol", {
+	if (steps.length > 0) parts.push(h("p", { class: "acct__label" }, w.willDo), h("ol", {
 		class: "steps",
 		"data-testid": `steps-${chain.id}-${kind}`
 	}, steps.map((step) => h("li", null, describe(chain, view, step)))));
-	if (skipped.length > 0) parts.push(h("p", { class: "muted" }, w.skipped), h("ul", { class: "steps skipped" }, skipped.map((choice) => h("li", null, choice[0] ? describe(chain, view, choice[0]) : ""))));
+	if (skipped.length > 0) parts.push(h("p", { class: "acct__label" }, w.skipped), h("ul", { class: "steps skipped" }, skipped.map((choice) => h("li", null, choice[0] ? describe(chain, view, choice[0]) : ""))));
 	const unread = plan.holdings.unreadable;
 	if (unread.length > 0) parts.push(h("div", {
-		class: "warn",
+		class: "notice notice--caution",
 		"data-testid": `unread-${chain.id}-${kind}`
 	}, h("p", null, w.unread(unread.map((address) => {
 		const name = knownVault(chain, address) ? vaultName(chain, address) : tokenOf(view, address).symbol;
 		return name === short(address) ? name : `${name} (${short(address)})`;
-	}).join(", "))), h("p", { class: "muted small" }, w.unreadHint)));
+	}).join(", "))), h("p", { class: "quiet" }, w.unreadHint)));
 	if (steps.length > 0) {
 		const shortOfEth = scanned.ownerBalance < plan.ethNeeded;
-		parts.push(h("p", { class: "muted" }, w.gas(fmt(plan.costEstimate, 18).replace(/^≈/, ""), fmt(plan.ethNeeded, 18), native, chain.name, fmt(scanned.ownerBalance, 18))));
-		if (shortOfEth) parts.push(h("p", { class: "bad" }, w.noEth(chain.name, native, owner)));
+		parts.push(h("p", { class: "gas" }, w.gas(fmt(plan.costEstimate, 18).replace(/^≈/, ""), fmt(plan.ethNeeded, 18), native, chain.name, fmt(scanned.ownerBalance, 18))));
+		if (shortOfEth) parts.push(h("p", { class: "notice notice--bad" }, w.noEth(chain.name, native, owner)));
+		const onlyCancel = steps.every((step) => step.action.kind === "cancel");
 		parts.push(h("button", {
-			class: "primary",
+			class: onlyCancel ? "btn btn--wide" : "btn btn--money btn--wide",
 			"data-testid": `take-${chain.id}-${kind}`,
 			disabled: shortOfEth || state.sendingNow || view.status !== "ready" || scanned.ownerKind === "contract",
-			onclick: () => takeOut(chain, kind, plan, steps.every((step) => step.action.kind === "cancel"))
-		}, steps.every((step) => step.action.kind === "cancel") ? w.askBack(short(owner)) : w.takeAll(short(owner))));
+			onclick: () => takeOut(chain, kind, plan, onlyCancel)
+		}, onlyCancel ? w.askBack(short(owner)) : w.takeAll(short(owner))));
 	}
 	if (view.sending && view.sending.kind === kind) parts.push(statusLine(chain, view));
 	return h("div", {
@@ -31346,17 +31612,17 @@ function statusLine(chain, view) {
 	};
 	const hash = sending.result && "hash" in sending.result ? sending.result.hash : sending.stage?.stage === "sent" ? sending.stage.hash : void 0;
 	const who = state.owner && isAddressEqual(state.owner, sending.owner) ? "" : ` (${w.forAddress(short(sending.owner))})`;
-	return h("p", {
-		class: tone,
+	return h("div", {
+		class: `status ${tone}`,
 		"data-testid": `status-${chain.id}-${sending.kind}`
-	}, `${sending.kind === "account" ? w.accountMain : w.accountTransit}${who}: ${text}`, hash ? h("span", null, " ", link(explorerTx(chain.explorer, hash), w.viewTx)) : null);
+	}, tone === "busy" ? loader(18) : null, h("p", null, `${sending.kind === "account" ? w.accountMain : w.accountTransit}${who}: ${text}`, hash ? h("span", null, " ", link(explorerTx(chain.explorer, hash), w.viewTx)) : null));
 }
 function findingLine(chain, finding) {
 	const w = words();
 	const line = (tone, ...children) => h("div", {
-		class: tone,
+		class: `status ${tone}`,
 		"data-testid": `finding-${chain.id}`
-	}, ...children);
+	}, tone === "busy" ? loader(18) : null, h("div", null, ...children));
 	switch (finding.phase) {
 		case "running": {
 			const stage = finding.stage;
@@ -31380,7 +31646,7 @@ function moreTokens(chain, view) {
 		ontoggle: (event) => {
 			view.moreOpen = event.target.open;
 		}
-	}, h("summary", { "data-testid": `more-${chain.id}` }, w.step3), h("p", { class: "muted" }, w.step3Hint(chain.name)), h("div", { class: "row" }, h("input", {
+	}, h("summary", { "data-testid": `more-${chain.id}` }, w.step3), h("p", { class: "quiet" }, w.step3Hint(chain.name)), h("div", { class: "row" }, h("input", {
 		id: `token-input-${chain.id}`,
 		class: "field",
 		"data-testid": `token-input-${chain.id}`,
@@ -31392,16 +31658,16 @@ function moreTokens(chain, view) {
 			view.tokenInput = event.target.value.trim();
 		}
 	}), h("button", {
-		class: "quiet-button",
+		class: "btn btn--line",
 		"data-testid": `token-add-${chain.id}`,
 		onclick: () => addToken(chain)
-	}, w.addToken)), view.tokenError ? h("p", { class: "bad" }, w.badAddress) : null, manual.length > 0 ? h("div", { class: "added" }, h("p", { class: "muted" }, w.added), h("ul", { class: "found" }, manual.map((token) => h("li", null, `${tokenOf(view, token).symbol} `, link(explorerAddress(chain.explorer, token), short(token)), " ", h("button", {
-		class: "quiet-button small",
+	}, w.addToken)), view.tokenError ? h("p", { class: "bad" }, w.badAddress) : null, manual.length > 0 ? h("div", { class: "added" }, h("p", { class: "acct__label" }, w.added), h("ul", { class: "found" }, manual.map((token) => h("li", null, h("span", null, `${tokenOf(view, token).symbol} `), h("span", { class: "addr" }, link(explorerAddress(chain.explorer, token), short(token))), h("button", {
+		class: "btn btn--line btn--tiny",
 		"data-testid": `token-remove-${chain.id}-${token.toLowerCase()}`,
 		disabled: state.sendingNow,
 		onclick: () => removeToken(chain, token)
 	}, w.removeToken))))) : null, h("button", {
-		class: "quiet-button",
+		class: "btn btn--line",
 		"data-testid": `find-${chain.id}`,
 		disabled: busy,
 		onclick: () => find(chain)
@@ -31417,7 +31683,7 @@ function moreTokens(chain, view) {
 				else view.take.delete(key);
 				scan(chain);
 			}
-		}), held === null ? ` ? ${info.symbol} ` : ` ${fmt(held, info.decimals)} ${info.symbol} `, link(explorerAddress(chain.explorer, info.address), short(info.address))), h("span", { class: "muted" }, ` — ${held === null ? `${w.foundUnread} ` : ""}${w.unknownToken}`));
+		}), h("span", null, held === null ? `? ${info.symbol} ` : `${fmt(held, info.decimals)} ${info.symbol} `, h("span", { class: "addr" }, link(explorerAddress(chain.explorer, info.address), short(info.address))), h("span", { class: "quiet" }, ` — ${held === null ? `${w.foundUnread} ` : ""}${w.unknownToken}`))));
 	})) : null);
 }
 function settingsBlock() {
@@ -31437,12 +31703,12 @@ function settingsBlock() {
 	});
 	const note = state.settingsNote;
 	return h("details", {
-		class: "band settings",
+		class: "fold settings",
 		open: state.settingsOpen,
 		ontoggle: (event) => {
 			state.settingsOpen = event.target.open;
 		}
-	}, h("summary", { "data-testid": "settings" }, w.settings), h("p", { class: "muted" }, w.settingsHint), EXIT_CHAINS.map((chain) => {
+	}, h("summary", { "data-testid": "settings" }, w.settings), h("p", { class: "quiet" }, w.settingsHint), EXIT_CHAINS.map((chain) => {
 		const listId = `rpcs-${chain.id}`;
 		return h("fieldset", { class: "net-settings" }, h("legend", null, chain.name), h("label", null, w.rpcLabel(chain.name), field(`rpc-${chain.id}`, `rpc-${chain.id}`, state.draft.rpc[chain.id] ?? "", (value) => {
 			state.draft.rpc[chain.id] = value;
@@ -31451,21 +31717,21 @@ function settingsBlock() {
 		})), h("label", null, w.fromLabel, field(`from-${chain.id}`, `from-${chain.id}`, state.draft.from[chain.id] ?? "", (value) => {
 			state.draft.from[chain.id] = value;
 		}, { inputmode: "numeric" })));
-	}), h("button", {
-		class: "quiet-button",
+	}), h("div", { class: "settings__save" }, h("button", {
+		class: "btn",
 		"data-testid": "settings-save",
 		onclick: () => saveDraft()
 	}, w.save), note && "saved" in note ? h("span", {
 		class: "good",
 		"data-testid": "settings-note"
-	}, ` ${w.saved}`) : null, note && "dropped" in note ? h("p", {
-		class: "bad",
+	}, w.saved) : null), note && "dropped" in note ? h("p", {
+		class: "notice notice--bad",
 		"data-testid": "settings-note"
 	}, w.notSaved(note.dropped.join(", "))) : null);
 }
 function footer() {
 	const w = words();
-	return h("footer", { class: "band foot" }, h("p", null, w.version(BUILD.version, BUILD.commit)), h("p", null, w.verify), h("p", null, `${w.repo} `, link("https://github.com/stvr-bogdan/titan-emergency-exit", "github.com/stvr-bogdan/titan-emergency-exit")), h("p", null, w.talksTo));
+	return h("footer", { class: "foot" }, h("p", null, w.version(BUILD.version, BUILD.commit)), h("p", null, w.verify), h("p", null, `${w.repo} `, link("https://github.com/stvr-bogdan/titan-emergency-exit", "github.com/stvr-bogdan/titan-emergency-exit")), h("p", null, w.talksTo));
 }
 function saveDraft() {
 	const w = words();
@@ -31744,7 +32010,7 @@ async function takeOut(chain, kind, plan, onlyCancel = false) {
 }
 if (window.top !== window.self) {
 	const app = document.getElementById("app");
-	if (app) app.replaceChildren(h("p", { class: "bad" }, words().framed));
+	if (app) app.replaceChildren(h("p", { class: "notice notice--bad" }, words().framed));
 	throw new Error("the exit page does not run inside a frame");
 }
 render();
@@ -31766,24 +32032,131 @@ document.addEventListener("visibilitychange", () => {
 </script>
     <style>
 /*
- * The app's look (one dark theme, ruled and unrounded, apps/web/src/styles/tokens.css) without its
- * fonts: the page carries no font of its own and uses what the device has.
+ * The app's look (Safe by Titan, apps/web/src/styles/tokens.css and app.css) without its fonts:
+ * the page carries no font of its own and uses what the device has. The same two themes, the
+ * same colours with the same meaning:
+ *   titanium - what is worked by hand: a button, a ticked box, the number of a step;
+ *   gold     - what leaves the account: the one button that sends it, and the logo's "BY TITAN";
+ *   white    - figures and addresses;
+ *   green and red - how it ended; amber - a warning, so that it is not taken for the brand's gold.
+ * Nothing floats here, so there is no glass: every surface lies on the page, matte, with a hairline edge.
  */
 :root {
   color-scheme: dark;
-  --ground: #0d0d0d;
-  --recess: #17181a;
-  --ink: #f1f1ee;
-  --ink-soft: #c6c9cc;
-  --ink-quiet: #979ca1;
-  --rule: #2b2d30;
-  --gold: #b9a468;
-  --gain: #58b888;
-  --loss: #e27c70;
-  --face-engraved: "Copperplate", "Copperplate Gothic Light", "Cinzel", "Trajan Pro", serif;
-  --face-book: "Newsreader", Georgia, "Times New Roman", serif;
-  --face-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --ground: #181b1f;
+  --surface: #1e2126;
+  --veil-rgb: 255 255 255;
+  --ground-glow: rgb(255 255 255 / 0.055);
+  --recess: rgb(var(--veil-rgb) / 0.04);
+  --ink: #f2f3f5;
+  --ink-soft: #c5c7ce;
+  --ink-quiet: #8b8e98;
+  --steel: #5b5e68;
+  --rule: rgb(var(--veil-rgb) / 0.11);
+  --rule-soft: rgb(var(--veil-rgb) / 0.07);
+  --accent: #ceaf68;
+  --gold: #ceaf68;
+  --on-accent: #17140c;
+  --brand-ti: #d5d5d7;
+  --brand-word: #dcdcde;
+  --titan-rgb: 190 191 194;
+  --titan: rgb(var(--titan-rgb));
+  --titan-soft: rgb(var(--titan-rgb) / 0.36);
+  --on-titan: #0c0d10;
+  --titan-plate: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--titan), #fff 34%),
+    var(--titan) 48%,
+    color-mix(in srgb, var(--titan), #000 20%)
+  );
+  --titan-plate-lit: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--titan), #fff 52%),
+    color-mix(in srgb, var(--titan), #fff 18%) 48%,
+    color-mix(in srgb, var(--titan), #000 10%)
+  );
+  --gold-plate: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--gold), #fff 38%),
+    var(--gold) 48%,
+    color-mix(in srgb, var(--gold), #000 22%)
+  );
+  --gold-plate-lit: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--gold), #fff 56%),
+    color-mix(in srgb, var(--gold), #fff 20%) 48%,
+    color-mix(in srgb, var(--gold), #000 12%)
+  );
+  --plate-edge: inset 0 1px 0 rgb(255 255 255 / 0.42), inset 0 -1px 0 rgb(0 0 0 / 0.2);
+  --caution: #e09f58;
+  --caution-edge: rgb(224 159 88 / 0.32);
+  --caution-bar: rgb(224 159 88 / 0.08);
+  --gain: #58c08f;
+  --gain-edge: rgb(88 192 143 / 0.3);
+  --gain-bar: rgb(88 192 143 / 0.1);
+  --loss: #e8766d;
+  --loss-edge: rgb(232 118 109 / 0.32);
+  --loss-bar: rgb(232 118 109 / 0.09);
+  --focus: rgb(var(--titan-rgb) / 0.9);
+  /* A tick drawn in titanium, before each promise at the head of the page. */
+  --tick: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M2.5 6.3l2.4 2.4 4.6-5' fill='none' stroke='%23bebfc2' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  --panel-shadow: 0 26px 44px -30px rgb(0 0 0 / 0.9), 0 2px 5px -2px rgb(0 0 0 / 0.6);
+
+  --r-card: 16px;
+  --r-panel: 12px;
+  --r-item: 10px;
+  --r-ctl: 10px;
+  --r-inner: 7px;
+
+  --face:
+    "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  --face-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --t-micro: 11.5px;
+  --t-small: 13.5px;
+  --t-body: 15px;
+  --t-lede: 16px;
+  --t-head: 17px;
+  --t-title: clamp(28px, 4.4vw, 40px);
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --ground: #f1f2f4;
+  --surface: #fff;
+  --veil-rgb: 14 16 22;
+  --ground-glow: transparent;
+  --recess: rgb(var(--veil-rgb) / 0.045);
+  --ink: #111318;
+  --ink-soft: #3b3f48;
+  --ink-quiet: #686c76;
+  --steel: #a0a4ad;
+  --rule: rgb(var(--veil-rgb) / 0.14);
+  --rule-soft: rgb(var(--veil-rgb) / 0.09);
+  --accent: #94752d;
+  --brand-ti: #1c1f24;
+  --brand-word: #1c1f24;
+  --titan-rgb: 82 86 94;
+  --on-titan: #fff;
+  --tick: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M2.5 6.3l2.4 2.4 4.6-5' fill='none' stroke='%2352565e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  --plate-edge: inset 0 1px 0 rgb(255 255 255 / 0.3), inset 0 -1px 0 rgb(0 0 0 / 0.22);
+  --caution: #b46b14;
+  --caution-edge: rgb(180 107 20 / 0.32);
+  --caution-bar: rgb(180 107 20 / 0.07);
+  --gain: #15845a;
+  --gain-edge: rgb(21 132 90 / 0.3);
+  --gain-bar: rgb(21 132 90 / 0.1);
+  --loss: #c5433a;
+  --loss-edge: rgb(197 67 58 / 0.3);
+  --loss-bar: rgb(197 67 58 / 0.08);
+  --panel-shadow: 0 22px 40px -28px rgb(20 24 34 / 0.34), 0 2px 5px -2px rgb(20 24 34 / 0.12);
+}
+
+/* ---------- the page ---------- */
 
 *,
 *::before,
@@ -31791,139 +32164,413 @@ document.addEventListener("visibilitychange", () => {
   box-sizing: border-box;
 }
 
-html,
+html {
+  background: var(--ground);
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
   margin: 0;
   background: var(--ground);
 }
 
 .pa {
-  max-width: 880px;
+  position: relative;
+  isolation: isolate;
+  max-width: calc(860px + 2 * clamp(16px, 4vw, 32px));
   margin: 0 auto;
-  padding: 24px clamp(14px, 4vw, 32px) 48px;
+  padding: 0 clamp(16px, 4vw, 32px) 40px;
   color: var(--ink);
-  font-family: var(--face-book);
-  font-size: 16px;
+  font-family: var(--face);
+  font-size: var(--t-body);
   line-height: 1.55;
+  font-variant-numeric: lining-nums tabular-nums;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizelegibility;
 }
 
-.pa p,
-.pa h1,
-.pa h2,
-.pa h3,
-.pa ul,
-.pa ol {
-  margin: 0 0 10px;
+/* The light behind the page, as in the app: one faint, colourless field from above. */
+.pa::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(90vw 52vh at 50% -14%, var(--ground-glow), transparent 72%), var(--ground);
+}
+
+:where(.pa) :where(p, h1, h2, h3, ul, ol) {
+  margin: 0;
+}
+
+:where(.pa) :where(h1, h2, h3) {
+  font-weight: 600;
 }
 
 .pa a {
-  color: var(--ink);
+  color: inherit;
   text-decoration: underline;
-  text-decoration-color: var(--ink-quiet);
+  text-decoration-color: rgb(var(--veil-rgb) / 0.35);
   text-underline-offset: 3px;
-  word-break: break-all;
+  overflow-wrap: anywhere;
+  transition: text-decoration-color 0.2s var(--ease);
 }
 
-.top {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--rule);
+.pa a:hover {
+  text-decoration-color: currentColor;
 }
 
-.top__title {
-  font-family: var(--face-engraved);
-  font-weight: 400;
-  font-size: clamp(20px, 3vw, 28px);
-  letter-spacing: 0.08em;
+.pa :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }
 
-.band {
-  padding: 20px 0;
-  border-bottom: 1px solid var(--rule);
+.pa ::selection {
+  background: var(--titan-soft);
 }
 
-.band h2 {
-  font-family: var(--face-engraved);
-  font-weight: 400;
-  font-size: 17px;
-  letter-spacing: 0.1em;
-}
-
-.muted-band h2 {
+.quiet {
   color: var(--ink-quiet);
-}
-
-.lede {
-  font-size: 18px;
-}
-
-.points {
-  padding-left: 20px;
-  color: var(--ink-soft);
-}
-
-.muted {
-  color: var(--ink-quiet);
-}
-
-.warn {
-  color: var(--gold);
-}
-
-.bad {
-  color: var(--loss);
 }
 
 .good {
   color: var(--gain);
 }
 
+.bad {
+  color: var(--loss);
+}
+
+.warn {
+  color: var(--caution);
+}
+
 .busy {
   color: var(--ink-soft);
 }
 
+/* An address, an amount of a token found: figures, not words. */
+.addr,
 .owner,
-.acct__head a,
 .field {
-  font-family: var(--face-data);
-  font-size: 13.5px;
+  font-family: var(--face-mono);
+  font-size: 13px;
+  letter-spacing: -0.01em;
 }
 
-button {
+/* ---------- the logo ---------- */
+
+.logo {
+  display: block;
+  flex: none;
+  overflow: visible;
+}
+
+.safe__tile {
+  fill: none;
+  stroke: var(--brand-ti);
+  stroke-width: 2;
+}
+
+.safe__ring {
+  fill: none;
+  stroke: var(--brand-ti);
+}
+
+.safe__metal {
+  fill: var(--brand-ti);
+}
+
+.safe__word {
+  fill: var(--brand-word);
+}
+
+.safe__by {
+  fill: var(--accent);
+}
+
+/* Waiting: the wheel is turned a quarter, rests, and is turned again. */
+.logo--turning .safe__turn {
+  animation: safe-turn 1.25s cubic-bezier(0.6, 0, 0.3, 1) var(--turn-delay, 0ms) infinite;
+}
+
+/* A small loader is drawn in the colour of the line it stands in. */
+.status .logo {
+  --brand-ti: currentColor;
+  margin-top: 2px;
+}
+
+@keyframes safe-turn {
+  72%,
+  100% {
+    transform: rotate(90deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo--turning .safe__turn {
+    animation: none;
+  }
+}
+
+/* ---------- the bar ---------- */
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 76px;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.bar__tools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pa .tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: var(--r-inner);
+  background: none;
   font: inherit;
-  color: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-quiet);
+  white-space: nowrap;
   cursor: pointer;
-  border-radius: 0;
+  transition:
+    color 0.2s var(--ease),
+    background-color 0.2s var(--ease);
 }
 
-button:disabled {
-  cursor: not-allowed;
-  opacity: 0.45;
+.pa .tool:hover {
+  background: var(--recess);
+  color: var(--ink);
 }
 
-.quiet-button {
-  background: transparent;
-  border: 1px solid var(--rule);
-  padding: 6px 12px;
+.pa .tool--theme {
+  width: 34px;
+  padding: 0;
+}
+
+.tool--theme svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------- the head of the page ---------- */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(32px, 6vw, 56px) 0 8px;
+}
+
+.title {
+  font-size: var(--t-title);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.lede {
+  max-width: 62ch;
+  font-size: var(--t-lede);
+  color: var(--ink-soft);
+}
+
+.points {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 72ch;
+  margin: 4px 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--t-small);
+  color: var(--ink-soft);
+}
+
+/* A small titanium tick before each promise the page keeps. */
+.points li {
+  position: relative;
+  padding-left: 26px;
+}
+
+.points li::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--titan-soft);
+  border-radius: 50%;
+  background: center / 10px no-repeat var(--tick);
+}
+
+/* ---------- steps ---------- */
+
+.band {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: clamp(32px, 5vw, 44px);
+}
+
+.band__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--t-head);
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+/* The number of a step, in a ring of titanium. */
+.band__n {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--titan-soft);
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--titan);
+}
+
+/* The step that waits for the one before it. */
+.band--later .band__head {
+  color: var(--ink-quiet);
+}
+
+.band--later .band__n {
+  border-color: var(--rule);
+  color: var(--ink-quiet);
+}
+
+.band__hint {
+  max-width: 72ch;
+  font-size: var(--t-small);
+  color: var(--ink-quiet);
+}
+
+.card {
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--panel-shadow);
+}
+
+.card--pad {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 20px;
+}
+
+/* ---------- buttons ---------- */
+
+.pa .btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: var(--r-ctl);
+  background: var(--titan-plate);
+  box-shadow: var(--plate-edge);
+  color: var(--on-titan);
+  font: inherit;
   font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition:
+    transform 0.2s var(--ease),
+    border-color 0.2s var(--ease),
+    box-shadow 0.2s var(--ease),
+    color 0.2s var(--ease);
 }
 
-.quiet-button:hover:not(:disabled) {
+.pa .btn:hover:not(:disabled) {
+  background: var(--titan-plate-lit);
+}
+
+.pa .btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+/* The button that sends what is on an account away from it: gold. */
+.pa .btn--money:not(:disabled) {
+  background: var(--gold-plate);
+  color: var(--on-accent);
+}
+
+.pa .btn--money:hover:not(:disabled) {
+  background: var(--gold-plate-lit);
+}
+
+/* A second button: an outline, not a plate. */
+.pa .btn--line {
+  border-color: var(--rule);
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink);
+}
+
+.pa .btn--line:hover:not(:disabled) {
+  border-color: rgb(var(--veil-rgb) / 0.24);
   background: var(--recess);
 }
 
-.primary {
-  margin-top: 6px;
-  background: var(--ink);
-  color: var(--ground);
-  border: 1px solid var(--ink);
-  padding: 10px 18px;
+/* The one action of an account. */
+.pa .btn--wide {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 4px;
+  border-radius: var(--r-panel);
   font-size: 15px;
+  white-space: normal;
+  text-align: center;
 }
+
+.pa .btn--small {
+  min-height: 34px;
+  padding: 0 14px;
+  font-size: 13px;
+}
+
+.pa .btn--tiny {
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: var(--r-inner);
+  font-size: 12px;
+}
+
+.pa .btn:disabled {
+  border-color: var(--rule-soft);
+  background: var(--recess);
+  box-shadow: none;
+  color: var(--ink-quiet);
+  cursor: not-allowed;
+}
+
+/* ---------- connecting ---------- */
 
 .wallets {
   display: flex;
@@ -31931,131 +32578,533 @@ button:disabled {
   gap: 10px;
 }
 
-.wallet {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--recess);
-  border: 1px solid var(--rule);
-  padding: 10px 14px;
+.pa .wallet {
+  min-height: 48px;
+  padding: 0 18px 0 14px;
 }
 
-.net {
-  margin-top: 16px;
-  padding: 14px 16px;
-  border: 1px solid var(--rule);
+.wallet img {
+  border-radius: 6px;
+}
+
+.owner-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+
+.owner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.pip {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--gain);
+}
+
+/* ---------- networks and accounts ---------- */
+
+.nets {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 
 .net__head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  margin-bottom: 8px;
+  gap: 12px;
+  padding: 16px 20px 14px;
+  border-bottom: 1px solid var(--rule-soft);
 }
 
-.net__head h3 {
-  margin: 0;
-  font-family: var(--face-engraved);
-  font-weight: 400;
-  letter-spacing: 0.08em;
+.net__name h3 {
+  font-size: var(--t-head);
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+.net__node {
+  font-size: 12.5px;
+  color: var(--ink-quiet);
+  overflow-wrap: anywhere;
+}
+
+/* A node the visitor chose, not one of the page's own: said so, in amber. */
+.net__node--own {
+  color: var(--caution);
+}
+
+.net__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 20px 18px;
 }
 
 .acct {
-  padding: 12px 0;
-  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.steps {
-  padding-left: 22px;
+.acct + .acct {
+  padding-top: 16px;
+  border-top: 1px solid var(--rule-soft);
 }
 
-.steps li {
-  margin-bottom: 4px;
+.acct__head {
+  overflow-wrap: anywhere;
 }
 
-.skipped {
+.acct__head strong {
+  font-weight: 600;
+}
+
+.acct__head .addr {
+  color: var(--ink-soft);
+}
+
+.acct__label {
+  font-size: var(--t-small);
+  font-weight: 500;
   color: var(--ink-quiet);
 }
 
-.note {
-  padding: 8px 10px;
-  margin-bottom: 10px;
-  background: var(--recess);
-  border-left: 2px solid var(--gold);
+.found {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--t-small);
 }
+
+.found li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  overflow-wrap: anywhere;
+}
+
+.added {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* What the operation will do, one numbered row under another. */
+.steps {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r-panel);
+  background: var(--recess);
+  counter-reset: step;
+}
+
+.steps li {
+  position: relative;
+  padding: 9px 14px 9px 46px;
+  font-size: var(--t-small);
+  overflow-wrap: anywhere;
+  counter-increment: step;
+}
+
+.steps li + li {
+  border-top: 1px solid var(--rule-soft);
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 9px;
+  left: 14px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--titan-soft);
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--titan);
+}
+
+/* What is left out this time: no number, and quiet. */
+.steps.skipped {
+  background: none;
+  color: var(--ink-quiet);
+}
+
+.steps.skipped li::before {
+  content: "–";
+  border-color: transparent;
+  color: var(--steel);
+}
+
+.gas {
+  font-size: var(--t-small);
+  color: var(--ink-quiet);
+}
+
+/* ---------- what is said beside the content ---------- */
+
+.notice {
+  padding: 12px 16px 13px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-item);
+  background: var(--recess);
+  font-size: var(--t-small);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+div.notice {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.notice--caution {
+  border-color: var(--caution-edge);
+  background: var(--caution-bar);
+  color: var(--ink);
+}
+
+.notice--bad {
+  border-color: var(--loss-edge);
+  background: var(--loss-bar);
+  color: var(--ink);
+}
+
+.notice .quiet {
+  color: var(--ink-soft);
+}
+
+/* A line about something that runs or has run: waiting, done, failed. */
+.status {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r-item);
+  background: var(--recess);
+  font-size: var(--t-small);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.status > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+/* A finished line is written in ink; its edge, its tint and a dot before it say how it ended. */
+.status.good {
+  --tone: var(--gain);
+  border-color: var(--gain-edge);
+  background: var(--gain-bar);
+}
+
+.status.bad {
+  --tone: var(--loss);
+  border-color: var(--loss-edge);
+  background: var(--loss-bar);
+}
+
+.status.warn {
+  --tone: var(--caution);
+  border-color: var(--caution-edge);
+  background: var(--caution-bar);
+}
+
+.status.good,
+.status.bad,
+.status.warn {
+  color: var(--ink);
+}
+
+.status.good::before,
+.status.bad::before,
+.status.warn::before {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: var(--tone);
+}
+
+/* ---------- ticks, fields, folds ---------- */
 
 .check {
-  display: block;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
   cursor: pointer;
 }
 
-.more {
-  margin-top: 10px;
-  padding-top: 10px;
-  border-top: 1px solid var(--rule);
+.pa .check input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 1px 0 0;
+  border: 1.5px solid rgb(var(--veil-rgb) / 0.4);
+  border-radius: 5px;
+  background: transparent;
+  appearance: none;
+  cursor: pointer;
+  transition:
+    background-color 0.15s var(--ease),
+    border-color 0.15s var(--ease);
 }
 
-.more summary,
-.settings summary {
-  cursor: pointer;
-  color: var(--ink-soft);
+.pa .check input:checked {
+  border-color: var(--titan);
+  background:
+    var(--titan)
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M2.5 6.3l2.4 2.4 4.6-5' fill='none' stroke='%230c0d10' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>")
+    center / 12px no-repeat;
+}
+
+:root[data-theme="light"] .pa .check input:checked {
+  background:
+    var(--titan)
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M2.5 6.3l2.4 2.4 4.6-5' fill='none' stroke='%23ffffff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>")
+    center / 12px no-repeat;
+}
+
+.pa .check input:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
 }
 
 .row {
   display: flex;
   gap: 8px;
-  margin: 8px 0;
 }
 
 .field {
   flex: 1;
   width: 100%;
   min-width: 0;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-ctl);
   background: var(--recess);
   color: var(--ink);
-  border: 1px solid var(--rule);
-  padding: 8px 10px;
+  transition: border-color 0.2s var(--ease);
 }
 
-.found {
-  padding-left: 0;
+.field::placeholder {
+  color: var(--ink-quiet);
+}
+
+.field:focus {
+  border-color: var(--titan-soft);
+  outline: none;
+}
+
+/* A fold: a question or a name in a line, and what it holds below it when opened. */
+.more {
+  margin-top: 2px;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.more > summary,
+.fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
   list-style: none;
-  margin-top: 8px;
+  font-size: var(--t-small);
+  font-weight: 500;
+  color: var(--ink-soft);
 }
 
-.found li {
-  margin-bottom: 6px;
+.more > summary {
+  padding-top: 14px;
+}
+
+.more > summary::-webkit-details-marker,
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.more > summary::after,
+.fold > summary::after {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin: 0 3px 3px;
+  border-right: 1.5px solid var(--ink-quiet);
+  border-bottom: 1.5px solid var(--ink-quiet);
+  transform: rotate(45deg);
+  transition: transform 0.2s var(--ease);
+}
+
+.more[open] > summary::after,
+.fold[open] > summary::after {
+  margin-bottom: -3px;
+  transform: rotate(-135deg);
+}
+
+.more > summary:hover,
+.fold > summary:hover {
+  color: var(--ink);
+}
+
+/* A details element is not laid out as a flex box everywhere: what it holds is spaced by margins. */
+.more > :not(summary) {
+  margin-top: 10px;
+}
+
+.more > p {
+  font-size: var(--t-small);
+}
+
+/* ---------- nodes and sources ---------- */
+
+.fold {
+  margin-top: clamp(32px, 5vw, 44px);
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r-card);
+  background: var(--surface);
+}
+
+.fold > summary {
+  padding: 16px 20px;
+  font-size: var(--t-head);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.fold[open] {
+  padding-bottom: 20px;
+}
+
+.fold[open] > summary {
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.fold > :not(summary) {
+  margin: 14px 20px 0;
+}
+
+.fold > p {
+  font-size: var(--t-small);
 }
 
 .net-settings {
-  border: 1px solid var(--rule);
-  margin: 12px 0;
-  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-block: 0;
+  padding: 14px 16px 16px;
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r-panel);
+}
+
+.net-settings legend {
+  padding: 0 6px;
+  margin-left: -6px;
+  font-weight: 600;
 }
 
 .net-settings label {
-  display: block;
-  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--t-small);
   color: var(--ink-soft);
-  font-size: 14px;
 }
+
+.settings__save {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: var(--t-small);
+}
+
+/* ---------- the foot ---------- */
 
 .foot {
-  border-bottom: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: clamp(32px, 5vw, 48px);
+  padding-top: 22px;
+  border-top: 1px solid var(--rule-soft);
+  font-size: 12.5px;
+  line-height: 1.55;
   color: var(--ink-quiet);
-  font-size: 14px;
 }
 
-.small {
-  font-size: 13px;
+.foot a {
+  color: var(--ink-soft);
 }
 
-.quiet-button.small {
-  padding: 2px 8px;
-}
+/* ---------- a phone ---------- */
 
-.added {
-  margin: 8px 0;
+@media (max-width: 560px) {
+  .bar {
+    min-height: 64px;
+  }
+
+  .bar .logo {
+    width: 96px;
+    height: 36px;
+  }
+
+  .card--pad,
+  .net__body {
+    padding-inline: 16px;
+  }
+
+  .net__head {
+    padding-inline: 16px;
+  }
+
+  .row {
+    flex-wrap: wrap;
+  }
+
+  .row .btn {
+    flex: 1;
+  }
+
+  .steps li {
+    padding-left: 42px;
+  }
+
+  .steps li::before {
+    left: 12px;
+  }
 }
 /*$vite$:1*/</style>
   </head>

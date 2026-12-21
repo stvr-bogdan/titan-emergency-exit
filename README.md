@@ -1,4 +1,4 @@
-# Titan — emergency exit / аварийный выход
+# Safe by Titan — emergency exit / аварийный выход
 
 **The page / страница: https://stvr-bogdan.github.io/titan-emergency-exit/** — bookmark it now / сохраните в закладки сейчас.
 
